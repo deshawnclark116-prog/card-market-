@@ -1,6 +1,6 @@
 # Card Bot — Daily Scouting Board
 
-**Last scan:** 2026-11-29 | **Status:** EARLY_SKILL_WATCHLIST_OFFSEASON_NO_BUYS
+**Last scan:** 2026-12-01 | **Status:** EARLY_SKILL_WATCHLIST_OFFSEASON_NO_BUYS
 
 **Paper-only experiment:** unverified catalog dollar values are HIDDEN. A verified same-card sale median is NOT an active offer. A player skill-change score is NOT an investment score.
 
@@ -143,11 +143,11 @@ More histories (37) are in the full-season JSON.
 ## Live pricing diagnostics
 
 - Provider: **[CardPricer public anonymous API](https://cardpricer.co)** (no key/account)
-- HTTP requests this scan: **14**
+- HTTP requests this scan: **12**
 - MLB players checked for public cards: **12**
-- Catalog cards discovered: **2**
+- Catalog cards discovered: **0**
 - Exact variant prices with >=5 independently title-matched sales: **0**
-- Feed status: **No API error reported**
+- Feed status: **HTTPError while fetching public card data**
 - Catalog price estimates: **QUARANTINED / NOT SHOWN** (independent values disagreed substantially).
 - Card-collector hype: **NOT VERIFIED**. Google search interest relative to Aaron Judge is not card demand.
 - Paper buying from unverified card-attention data: **BLOCKED**.
@@ -391,8 +391,6 @@ The public feed supplied some grossly inconsistent catalog estimates. They are r
 
 | Player | Identified reference | Advertised all-in | Low-entry status | Catalog mark | Verified same-card sales | Decision |
 |---|---|---:|---|---|---:|---|
-| Cristofer Torin | 2023 Bowman Chrome Sapphire Edition Prospects #204 (PSA 10) | unknown | FIRST BOWMAN PACK AUTO NOT VERIFIED | **UNVERIFIED — HIDDEN** | — | PRICE GUIDE ONLY (NOT VERIFIED BUY) (missing or low deal score; missing or low breakout score; card-collector hype NOT verified; search ratio is not proof of quiet demand; price trend missing; Low-entry 1st Bowman auto not verified: FIRST_BOWMAN_PACK_AUTO_NOT_VERIFIED; no five independently title-matched recent sales of this EXACT card/grade; verified independent same-card sold comps unavailable) |
-| Aroon Escobar | 2025 Bowman Chrome Prospects #BCP65 (PSA 9) | unknown | FIRST BOWMAN PACK AUTO NOT VERIFIED | **UNVERIFIED — HIDDEN** | — | PRICE GUIDE ONLY (NOT VERIFIED BUY) (missing or low deal score; missing or low breakout score; card-collector hype NOT verified; search ratio is not proof of quiet demand; price trend missing; Low-entry 1st Bowman auto not verified: FIRST_BOWMAN_PACK_AUTO_NOT_VERIFIED; no five independently title-matched recent sales of this EXACT card/grade; verified independent same-card sold comps unavailable) |
 
 ## Player skill-change explanations
 

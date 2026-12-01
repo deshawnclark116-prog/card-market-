@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-01",
   "discovery": {
     "additional_upward_trajectories": [
       {
@@ -989,7 +989,7 @@
         "source": "https://prospectpulsev1.com/pipeline/"
       }
     ],
-    "as_of": "2026-11-29",
+    "as_of": "2026-12-01",
     "eligible_for_log_sampling": 88,
     "evidence_tier_counts": {
       "BUILDING_14_AND_28": 0,
@@ -1222,7 +1222,7 @@
         "player_id": "828148"
       },
       {
-        "age": 18,
+        "age": 19,
         "development_phase": "REGRESSING_AFTER_UPTREND",
         "early_signal_now": false,
         "first_observed_uptrend": "2026-06-20",
@@ -1782,7 +1782,7 @@
   "market_data": {
     "card_hype_validated": false,
     "card_variants_with_independent_five_sale_match": 0,
-    "catalog_card_rows": 2,
+    "catalog_card_rows": 0,
     "catalog_price_field_trusted": false,
     "catalog_prices_validated": false,
     "caution": "Public catalog marks may be incorrectly attributed; only independently exact-matched SOLD records can trigger a PAPER proxy buy.",
@@ -2775,7 +2775,7 @@
           "source": "https://prospectpulsev1.com/pipeline/"
         }
       ],
-      "as_of": "2026-11-29",
+      "as_of": "2026-12-01",
       "eligible_for_log_sampling": 88,
       "evidence_tier_counts": {
         "BUILDING_14_AND_28": 0,
@@ -3008,7 +3008,7 @@
           "player_id": "828148"
         },
         {
-          "age": 18,
+          "age": 19,
           "development_phase": "REGRESSING_AFTER_UPTREND",
           "early_signal_now": false,
           "first_observed_uptrend": "2026-06-20",
@@ -3567,11 +3567,11 @@
     },
     "feed_price_filter_used": false,
     "hype_note": "No Google-search percentage is used to classify a prospect as quiet. Top-100 ranking membership is only evidence of already-publicized prospects. Paper buys require card-specific market validation.",
-    "last_error": null,
+    "last_error": "HTTPError while fetching public card data",
     "no_accounts": true,
     "players_checked": 12,
     "provider": "CardPricer anonymous public API (NO KEY)",
-    "requests_used": 14
+    "requests_used": 12
   },
   "note": "PRE-HYPE PROSPECT RADAR. The GitHub-readable index data/card_bot_full_season_latest.json links to a full per-player game-log, block and rolling-checkpoint history. This is not proof of low card hype, affordable prices or a future breakout; no unverified paper buy.",
   "paper_buys_today": [],
@@ -3680,7 +3680,7 @@
       "reason": "A, age 18: 14v14 K% 27.9%\u219215.9%, BB% 18.0%\u219220.6%, ISO 0.163\u21920.400; Only the short horizon is testable; NOT yet confirmed. Up to 28 same-team games assessed. Last game 2026-09-06. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "CURRENT_UPTREND",
         "first_game": "2026-05-02",
@@ -4132,7 +4132,7 @@
       "reason": "A, age 20: 14v14 K% 20.8%\u21929.3%, BB% 17.0%\u219218.5%, ISO 0.140\u21920.262; Only the short horizon is testable; NOT yet confirmed. Up to 28 same-team games assessed. Last game 2026-09-06. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-05-02",
@@ -4574,7 +4574,7 @@
       "reason": "AAA, age 23: 14v14 K% 28.1%\u219219.4%, BB% 14.1%\u219210.4%, ISO 0.096\u21920.167; Only the short horizon is testable; NOT yet confirmed. Up to 28 same-team games assessed. Last game 2026-09-19. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-04",
@@ -5198,7 +5198,7 @@
       "reason": "AA, age 22: 14v14 K% 30.3%\u219221.2%, BB% 12.1%\u219213.6%, ISO 0.161\u21920.148; Only the short horizon is testable; NOT yet confirmed. Up to 28 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-04",
@@ -5842,7 +5842,7 @@
       "reason": "AA, age 21: 14v14 K% 40.4%\u219229.7%, BB% 7.0%\u219212.5%, ISO 0.157\u21920.273; Recent improvement is NOT confirmed by the 28-game comparison. Up to 56 same-team games assessed. Last game 2026-09-12. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-21",
@@ -6351,7 +6351,7 @@
       "reason": "A, age 19: 14v14 K% 20.0%\u21927.4%, BB% 13.8%\u219211.8%, ISO 0.018\u21920.190; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-08-28. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-03",
@@ -6965,7 +6965,7 @@
       "reason": "AA, age 21: 14v14 K% 26.1%\u219214.8%, BB% 15.9%\u219213.1%, ISO 0.018\u21920.096; Longer-window evidence conflicts with a shorter improvement. Up to 84 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-02",
@@ -7554,7 +7554,7 @@
       "reason": "AA, age 22: 14v14 K% 37.5%\u219228.1%, BB% 5.4%\u219231.2%, ISO 0.440\u21920.419; Recent improvement is NOT confirmed by the 28-game comparison. Up to 56 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-04",
@@ -8225,7 +8225,7 @@
       "reason": "A+, age 20: 14v14 K% 30.6%\u219225.0%, BB% 17.7%\u219221.7%, ISO 0.080\u21920.213; Recent improvement is NOT confirmed by the 28-game comparison. Up to 56 same-team games assessed. Last game 2026-08-25. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-04",
@@ -8755,7 +8755,7 @@
       "reason": "AAA, age 23: 14v14 K% 30.2%\u219216.7%, BB% 7.9%\u219210.6%, ISO 0.143\u21920.153; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-09-20. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-03-27",
@@ -9262,51 +9262,7 @@
     {
       "age": 21,
       "breakout_score_not_probability": 28.8,
-      "checks": [
-        {
-          "active_offer_all_in_usd": null,
-          "all_in_paper_usd": null,
-          "card": "2023 Bowman Chrome Sapphire Edition Prospects #204 (PSA 10)",
-          "card_id": "6fa83913-bbbd-4493-aed3-7672d7dd3f08",
-          "catalog_guide_price_usd": null,
-          "catalog_raw_untrusted_usd": 24.5,
-          "cheap_acquisition_verified": false,
-          "cheap_delivered_price_usd": null,
-          "cheap_entry_screen": {
-            "all_in_price_usd": null,
-            "discount_to_same_card_sold_median_pct": null,
-            "item_price_usd": null,
-            "low_entry_verified": false,
-            "market_lag_verified": false,
-            "max_all_in_usd": 10.0,
-            "max_item_usd": 5.0,
-            "same_card_sold_median_usd": null,
-            "status": "FIRST_BOWMAN_PACK_AUTO_NOT_VERIFIED",
-            "warning": "A low dollar price alone is not a bargain, or proof of low card-market hype."
-          },
-          "cheap_item_price_usd": null,
-          "decision": "PRICE GUIDE ONLY (NOT VERIFIED BUY)",
-          "last_sale": null,
-          "listing_title": null,
-          "listing_url": null,
-          "market_lag_verified": false,
-          "note": "Unverified price guide unless exact sold comps exist",
-          "provenance_url": null,
-          "quote_fresh": false,
-          "reasons": [
-            "missing or low deal score",
-            "missing or low breakout score",
-            "card-collector hype NOT verified; search ratio is not proof of quiet demand",
-            "price trend missing",
-            "Low-entry 1st Bowman auto not verified: FIRST_BOWMAN_PACK_AUTO_NOT_VERIFIED",
-            "no five independently title-matched recent sales of this EXACT card/grade",
-            "verified independent same-card sold comps unavailable"
-          ],
-          "sold_comps": null,
-          "sold_median_usd": null,
-          "variant_key": null
-        }
-      ],
+      "checks": [],
       "collector_hype_status": "NOT MEASURED",
       "deal_score_not_probability": null,
       "early_signal": {
@@ -9483,7 +9439,7 @@
       "reason": "AA, age 21: 14v14 K% 12.3%\u21928.5%, BB% 4.6%\u21929.9%, ISO 0.200\u21920.206; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-03",
@@ -9967,51 +9923,7 @@
     {
       "age": 21,
       "breakout_score_not_probability": 25.2,
-      "checks": [
-        {
-          "active_offer_all_in_usd": null,
-          "all_in_paper_usd": null,
-          "card": "2025 Bowman Chrome Prospects #BCP65 (PSA 9)",
-          "card_id": "b4f96102-bf81-4359-be4f-36dbc4bbba13",
-          "catalog_guide_price_usd": null,
-          "catalog_raw_untrusted_usd": 29.61,
-          "cheap_acquisition_verified": false,
-          "cheap_delivered_price_usd": null,
-          "cheap_entry_screen": {
-            "all_in_price_usd": null,
-            "discount_to_same_card_sold_median_pct": null,
-            "item_price_usd": null,
-            "low_entry_verified": false,
-            "market_lag_verified": false,
-            "max_all_in_usd": 10.0,
-            "max_item_usd": 5.0,
-            "same_card_sold_median_usd": null,
-            "status": "FIRST_BOWMAN_PACK_AUTO_NOT_VERIFIED",
-            "warning": "A low dollar price alone is not a bargain, or proof of low card-market hype."
-          },
-          "cheap_item_price_usd": null,
-          "decision": "PRICE GUIDE ONLY (NOT VERIFIED BUY)",
-          "last_sale": null,
-          "listing_title": null,
-          "listing_url": null,
-          "market_lag_verified": false,
-          "note": "Unverified price guide unless exact sold comps exist",
-          "provenance_url": null,
-          "quote_fresh": false,
-          "reasons": [
-            "missing or low deal score",
-            "missing or low breakout score",
-            "card-collector hype NOT verified; search ratio is not proof of quiet demand",
-            "price trend missing",
-            "Low-entry 1st Bowman auto not verified: FIRST_BOWMAN_PACK_AUTO_NOT_VERIFIED",
-            "no five independently title-matched recent sales of this EXACT card/grade",
-            "verified independent same-card sold comps unavailable"
-          ],
-          "sold_comps": null,
-          "sold_median_usd": null,
-          "variant_key": null
-        }
-      ],
+      "checks": [],
       "collector_hype_status": "NOT MEASURED",
       "deal_score_not_probability": null,
       "early_signal": {
@@ -10185,7 +10097,7 @@
       "reason": "AA, age 21: 14v14 K% 17.5%\u219214.0%, BB% 14.0%\u21928.8%, ISO 0.167\u21920.260; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-11-29",
+        "as_of": "2026-12-01",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-02",
@@ -10714,7 +10626,7 @@
   "portfolio": {
     "cash_remaining_usd": 100.0,
     "days_recorded": 0,
-    "ends_on": "2026-12-29",
+    "ends_on": "2026-12-31",
     "important": "Estimated liquidation is NOT realized profit and assumes a buyer exists at the recent sold median. All entries are simulated fills from active listing snapshots where available; last valuation may be up to 7 days old. No real transaction occurs.",
     "indicative_net_liquidation_usd": 100.0,
     "indicative_return_pct": 0.0,
@@ -10723,7 +10635,7 @@
     "number_of_paper_buys": 0,
     "positions": [],
     "stale_or_unverified_marks": 0,
-    "started_on": "2026-11-29",
+    "started_on": "2026-12-01",
     "status": "IN_PROGRESS"
   },
   "source": "Official MiLB early skill-change detector + public card identities",
