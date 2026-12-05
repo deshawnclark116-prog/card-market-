@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-04",
-  "games_recorded": 8993,
+  "as_of": "2026-12-05",
+  "games_recorded": 8984,
   "note": "Click each history_path for all per-game records, 14-game blocks, 7-game checkpoints, phase events, season totals and team stints. Development phases are descriptive, not future-breakout or investment odds.",
   "player_count": 88,
   "players": [
@@ -343,6 +343,23 @@
       "name": "Conor Essenburg",
       "player_id": "828148",
       "season_pa": 435
+    },
+    {
+      "age": 24,
+      "current_direction": "UPTREND",
+      "development_phase": "REBOUNDING_AFTER_DOWNTREND",
+      "early_signal_now": true,
+      "first_game": "2026-03-27",
+      "first_observed_uptrend": "2026-07-18",
+      "games_available": 104,
+      "history_path": "data/card_bot_season_players/2026/694876.json",
+      "last_game": "2026-09-20",
+      "last_observed_downtrend": "2026-08-25",
+      "last_observed_uptrend": "2026-09-13",
+      "level": "AAA",
+      "name": "Cooper Ingle",
+      "player_id": "694876",
+      "season_pa": 473
     },
     {
       "age": 21,
@@ -1057,23 +1074,6 @@
       "name": "Luke Adams",
       "player_id": "702726",
       "season_pa": 295
-    },
-    {
-      "age": 22,
-      "current_direction": "UPTREND",
-      "development_phase": "REBOUNDING_AFTER_DOWNTREND",
-      "early_signal_now": false,
-      "first_game": "2026-04-03",
-      "first_observed_uptrend": "2026-05-06",
-      "games_available": 113,
-      "history_path": "data/card_bot_season_players/2026/694211.json",
-      "last_game": "2026-09-01",
-      "last_observed_downtrend": "2026-07-24",
-      "last_observed_uptrend": "2026-08-26",
-      "level": "AAA",
-      "name": "Manuel Pena",
-      "player_id": "694211",
-      "season_pa": 506
     },
     {
       "age": 21,
