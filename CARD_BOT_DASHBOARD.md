@@ -1,6 +1,6 @@
 # Card Bot — Daily Scouting Board
 
-**Last scan:** 2026-12-05 | **Status:** EARLY_SKILL_WATCHLIST_OFFSEASON_NO_BUYS
+**Last scan:** 2026-12-06 | **Status:** EARLY_SKILL_WATCHLIST_OFFSEASON_NO_BUYS
 
 **Paper-only experiment:** unverified catalog dollar values are HIDDEN. A verified same-card sale median is NOT an active offer. A player skill-change score is NOT an investment score.
 
@@ -12,7 +12,7 @@
 
 - Cash remaining: **USD 100.00**
 - Paper purchases recorded: **0**
-- Players considered today: **13**
+- Players considered today: **12**
 - Estimated net liquidation, not realized: **USD 100.00**
 
 ## Paper holdings
@@ -27,14 +27,14 @@
 - Context: **OFFSEASON / retrospectively reviewing last season (no new games today)**
 - MiLB season rows read: **3527**
 - Player game-log feeds with data: **88**
-- Skill-change candidates: **22**
+- Skill-change candidates: **21**
 - Full-season tracking: **every available game** from first to last in a sampled player's season, including earlier streaks, slumps, rebounds and team changes
 - Players with complete development histories: **88**
-- Individual game observations retained: **8984**
+- Individual game observations retained: **9022**
 - Compare all-season 14-game blocks plus **rolling 7/14/28-game checkpoints**, saved every seven games and at the last game
 - Separate most recent comparison periods: **14v14, 28v28, 42v42** (up to 84 recent games); those overlapping horizons do not determine the entire seasonal history
 - [**Open the full-season index**](data/card_bot_full_season_latest.json) to find one readable JSON file per player (all games, rolling checkpoints, phase events)
-- Evidence tiers: **{'SUSTAINED_ACROSS_14_28_42': 0, 'BUILDING_14_AND_28': 0, 'EARLY_14_ONLY': 4, 'SHORT_SPIKE_NOT_CONFIRMED': 8, 'LONG_HORIZON_CONFLICT': 1}**
+- Evidence tiers: **{'SUSTAINED_ACROSS_14_28_42': 0, 'BUILDING_14_AND_28': 0, 'EARLY_14_ONLY': 4, 'SHORT_SPIKE_NOT_CONFIRMED': 7, 'LONG_HORIZON_CONFLICT': 1}**
 - Levels unavailable: **none**
 - Major-league exposure filter: **available**
 - A skill-change signal is NOT proof of low card-market hype or a fair card price.
@@ -44,7 +44,7 @@
 
 **Every player discovered from the raw game logs appears here,** including publicly ranked prospects, players without a Bowman 1st autograph, and players whose cards are not cheap. Do NOT treat the separate card-buy shortlist as the complete baseball research list. Numeric scores are uncalibrated skill-change heuristics—not breakout likelihoods.
 
-**22 skill-change candidates** across 88 sampled players. Each 14v14 change compares the most recent 14 games with the 14 games before them; negative K% changes mean fewer strikeouts, positive BB% and ISO changes mean more walks and extra-base power. These late-season patterns have NOT yet been forward-validated.
+**21 skill-change candidates** across 88 sampled players. Each 14v14 change compares the most recent 14 games with the 14 games before them; negative K% changes mean fewer strikeouts, positive BB% and ISO changes mean more walks and extra-base power. These late-season patterns have NOT yet been forward-validated.
 
 | Signal rank | Player / full game history | Age / level | Games | Skill score | Recent 14v14 deltas | Evidence tier | Public recognition |
 |---:|---|---|---:|---:|---|---|---|
@@ -63,13 +63,12 @@
 | 13 | [Handelfry Encarnacion](data/card_bot_season_players/2026/821136.json) | 19 / A | 111 | 42.4 | K -12.7% / BB -2.1% / ISO +0.172 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
 | 14 | [Jaison Chourio](data/card_bot_season_players/2026/702693.json) | 21 / AA | 115 | 39.7 | K -11.3% / BB -2.8% / ISO +0.079 | LONG HORIZON CONFLICT | Unranked on checked Top-100; hobby hype unknown |
 | 15 | [Andrew Fischer](data/card_bot_season_players/2026/702652.json) | 22 / AA | 126 | 38.6 | K -9.4% / BB +25.9% / ISO -0.021 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
-| 16 | [Starlyn Caba](data/card_bot_season_players/2026/806965.json) | 20 / A+ | 81 | 38.2 | K -5.7% / BB +3.9% / ISO +0.133 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
-| 17 | [Bryan Rincon](data/card_bot_season_players/2026/804858.json) | 22 / AA | 118 | 37.7 | K -3.6% / BB +11.5% / ISO +0.092 | SHORT SPIKE NOT CONFIRMED | RANKED — not a quiet-card claim |
-| 18 | [Cooper Ingle](data/card_bot_season_players/2026/694876.json) | 24 / AAA | 104 | 37.7 | K -13.8% / BB -17.2% / ISO +0.232 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
-| 19 | [Zach Ehrhard](data/card_bot_season_players/2026/701394.json) | 23 / AAA | 138 | 35.0 | K -13.5% / BB +2.7% / ISO +0.010 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
-| 20 | [Franklin Arias](data/card_bot_season_players/2026/808265.json) | 21 / AAA | 117 | 32.7 | K -3.2% / BB +3.0% / ISO +0.024 | EARLY 14 ONLY | RANKED — not a quiet-card claim |
-| 21 | [Cristofer Torin](data/card_bot_season_players/2026/800198.json) | 21 / AA | 118 | 28.8 | K -3.9% / BB +5.2% / ISO +0.006 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
-| 22 | [Aroon Escobar](data/card_bot_season_players/2026/800169.json) | 21 / AA | 132 | 25.2 | K -3.5% / BB -5.3% / ISO +0.093 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
+| 16 | [Bryan Rincon](data/card_bot_season_players/2026/804858.json) | 22 / AA | 118 | 37.7 | K -3.6% / BB +11.5% / ISO +0.092 | SHORT SPIKE NOT CONFIRMED | RANKED — not a quiet-card claim |
+| 17 | [Cooper Ingle](data/card_bot_season_players/2026/694876.json) | 24 / AAA | 104 | 37.7 | K -13.8% / BB -17.2% / ISO +0.232 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
+| 18 | [Zach Ehrhard](data/card_bot_season_players/2026/701394.json) | 23 / AAA | 138 | 35.0 | K -13.5% / BB +2.7% / ISO +0.010 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
+| 19 | [Franklin Arias](data/card_bot_season_players/2026/808265.json) | 21 / AAA | 117 | 32.7 | K -3.2% / BB +3.0% / ISO +0.024 | EARLY 14 ONLY | RANKED — not a quiet-card claim |
+| 20 | [Cristofer Torin](data/card_bot_season_players/2026/800198.json) | 21 / AA | 118 | 28.8 | K -3.9% / BB +5.2% / ISO +0.006 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
+| 21 | [Aroon Escobar](data/card_bot_season_players/2026/800169.json) | 21 / AA | 132 | 25.2 | K -3.5% / BB -5.3% / ISO +0.093 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
 
 ### Already-publicized names removed from early shortlist
 
@@ -95,9 +94,9 @@ These phase counts include **all sampled hitters**, not merely today's top break
 | Development phase (descriptive) | Players |
 |---|---:|
 | REGRESSING AFTER UPTREND | 21 |
-| REBOUNDING AFTER DOWNTREND | 20 |
 | EARLIER UPTREND CURRENT WINDOW UNAVAILABLE | 19 |
-| EARLIER UPTREND NOW MIXED OR FLAT | 17 |
+| REBOUNDING AFTER DOWNTREND | 19 |
+| EARLIER UPTREND NOW MIXED OR FLAT | 18 |
 | INSUFFICIENT RECENT EVIDENCE | 6 |
 | CURRENT DOWNTREND | 2 |
 | CURRENT UPTREND | 2 |
@@ -130,14 +129,14 @@ These phase counts include **all sampled hitters**, not merely today's top break
 | [Luis Arana](data/card_bot_season_players/2026/829854.json) | A | 81 | 2026-08-12 | REGRESSING AFTER UPTREND | 2026-09-05 |
 | [Gage Miller](data/card_bot_season_players/2026/824028.json) | AAA | 80 | 2026-05-22 | REGRESSING AFTER UPTREND | 2026-09-19 |
 | [Franklin Primera](data/card_bot_season_players/2026/829398.json) | A | 78 | 2026-09-01 | REGRESSING AFTER UPTREND | 2026-09-06 |
-More histories (37) are in the full-season JSON.
+More histories (38) are in the full-season JSON.
 
 
 ## Live pricing diagnostics
 
 - Provider: **[CardPricer public anonymous API](https://cardpricer.co)** (no key/account)
-- HTTP requests this scan: **15**
-- MLB players checked for public cards: **13**
+- HTTP requests this scan: **14**
+- MLB players checked for public cards: **12**
 - Catalog cards discovered: **2**
 - Exact variant prices with >=5 independently title-matched sales: **0**
 - Feed status: **No API error reported**
@@ -161,11 +160,10 @@ No paper holdings yet.
 | 6 | Handelfry Encarnacion | A | 19 | 111 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 42.4 | [Full season](data/card_bot_season_players/2026/821136.json) |
 | 7 | Jaison Chourio | AA | 21 | 115 | REBOUNDING AFTER DOWNTREND | LONG WINDOW CONFLICT | 39.7 | [Full season](data/card_bot_season_players/2026/702693.json) |
 | 8 | Andrew Fischer | AA | 22 | 126 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 38.6 | [Full season](data/card_bot_season_players/2026/702652.json) |
-| 9 | Starlyn Caba | A+ | 20 | 81 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 38.2 | [Full season](data/card_bot_season_players/2026/806965.json) |
-| 10 | Cooper Ingle | AAA | 24 | 104 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 37.7 | [Full season](data/card_bot_season_players/2026/694876.json) |
-| 11 | Zach Ehrhard | AAA | 23 | 138 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 35.0 | [Full season](data/card_bot_season_players/2026/701394.json) |
-| 12 | Cristofer Torin | AA | 21 | 118 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 28.8 | [Full season](data/card_bot_season_players/2026/800198.json) |
-| 13 | Aroon Escobar | AA | 21 | 132 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 25.2 | [Full season](data/card_bot_season_players/2026/800169.json) |
+| 9 | Cooper Ingle | AAA | 24 | 104 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 37.7 | [Full season](data/card_bot_season_players/2026/694876.json) |
+| 10 | Zach Ehrhard | AAA | 23 | 138 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 35.0 | [Full season](data/card_bot_season_players/2026/701394.json) |
+| 11 | Cristofer Torin | AA | 21 | 118 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 28.8 | [Full season](data/card_bot_season_players/2026/800198.json) |
+| 12 | Aroon Escobar | AA | 21 | 132 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 25.2 | [Full season](data/card_bot_season_players/2026/800169.json) |
 
 ## Multi-window skill evidence — fluke or sustained?
 
@@ -197,9 +195,6 @@ Each row compares the most recent N games against the **immediately preceding N 
 | Andrew Fischer | 14 vs 14 (56/64 PA) | 37.5% → 28.1% | 5.4% → 31.2% | 0.440 → 0.419 | K, BB | SUPPORTS CHANGE |
 | Andrew Fischer | 28 vs 28 (128/120 PA) | 33.6% → 32.5% | 16.4% → 19.2% | 0.262 → 0.430 | ISO | NOT CONFIRMED |
 | Andrew Fischer | 42 vs 42 | — | — | — | — | TEAM CHANGE |
-| Starlyn Caba | 14 vs 14 (62/60 PA) | 30.6% → 25.0% | 17.7% → 21.7% | 0.080 → 0.213 | ISO | NOT CONFIRMED |
-| Starlyn Caba | 28 vs 28 (135/122 PA) | 23.0% → 27.9% | 20.7% → 19.7% | 0.125 → 0.144 | none | NOT CONFIRMED |
-| Starlyn Caba | 42 vs 42 | — | — | — | — | INSUFFICIENT GAMES |
 | Cooper Ingle | 14 vs 14 (67/63 PA) | 32.8% → 19.0% | 28.4% → 11.1% | 0.000 → 0.232 | K, ISO | SUPPORTS CHANGE |
 | Cooper Ingle | 28 vs 28 (137/130 PA) | 20.4% → 26.2% | 15.3% → 20.0% | 0.254 → 0.125 | BB | NOT CONFIRMED |
 | Cooper Ingle | 42 vs 42 (197/199 PA) | 22.3% → 24.6% | 12.7% → 19.6% | 0.226 → 0.208 | BB | NOT CONFIRMED |
@@ -282,12 +277,6 @@ Each line represents a **separate chronological block** of games. The final bloc
 | Andrew Fischer | 2 / 5015 | 43-56 | 2026-08-25 | 56 | 0.170 | 0.250 | 0.447 | 0.277 | 35.7% | 10.7% | 4 |
 | Andrew Fischer | 2 / 5015 | 57-70 | 2026-09-11 | 62 | 0.333 | 0.532 | 0.976 | 0.643 | 29.0% | 30.6% | 9 |
 | Andrew Fischer | 2 / 5015 | 71-72 (partial) | 2026-09-13 | 10 | 0.333 | 0.400 | 0.667 | 0.333 | 20.0% | 10.0% | 1 |
-| Starlyn Caba | 1 / 554 | 1-14 | 2026-04-22 | 64 | 0.302 | 0.406 | 0.491 | 0.189 | 21.9% | 14.1% | 2 |
-| Starlyn Caba | 1 / 554 | 15-28 | 2026-05-14 | 66 | 0.207 | 0.364 | 0.321 | 0.113 | 21.2% | 18.2% | 1 |
-| Starlyn Caba | 1 / 554 | 29-42 | 2026-06-24 | 69 | 0.245 | 0.420 | 0.434 | 0.189 | 24.6% | 23.2% | 2 |
-| Starlyn Caba | 1 / 554 | 43-56 | 2026-07-17 | 66 | 0.235 | 0.394 | 0.314 | 0.078 | 22.7% | 19.7% | 0 |
-| Starlyn Caba | 1 / 554 | 57-70 | 2026-08-08 | 61 | 0.157 | 0.295 | 0.294 | 0.137 | 31.1% | 14.8% | 1 |
-| Starlyn Caba | 1 / 554 | 71-81 (partial) | 2026-08-25 | 47 | 0.286 | 0.468 | 0.429 | 0.143 | 23.4% | 25.5% | 1 |
 | Cooper Ingle | 1 / 445 | 1-14 | 2026-04-21 | 52 | 0.355 | 0.615 | 0.742 | 0.387 | 17.3% | 38.5% | 4 |
 | Cooper Ingle | 1 / 445 | 15-28 | 2026-05-21 | 61 | 0.365 | 0.459 | 0.615 | 0.250 | 24.6% | 14.8% | 3 |
 | Cooper Ingle | 1 / 445 | 29-42 | 2026-06-11 | 65 | 0.196 | 0.292 | 0.375 | 0.179 | 26.2% | 12.3% | 2 |
@@ -361,10 +350,6 @@ Events below are **as-of observations** of a 14v14 comparison at the date shown�
 | Andrew Fischer | 2026-07-31 | 89 | DOWNTREND | -2.2% | -11.0% | -0.107 |
 | Andrew Fischer | 2026-09-03 | 117 | DOWNTREND | +3.6% | -7.6% | +0.233 |
 | Andrew Fischer | 2026-09-11 | 124 | UPTREND | -6.7% | +19.9% | +0.366 |
-| Starlyn Caba | 2026-06-24 | 42 | UPTREND | +3.4% | +5.0% | +0.075 |
-| Starlyn Caba | 2026-07-17 | 56 | DOWNTREND | -1.9% | -3.5% | -0.110 |
-| Starlyn Caba | 2026-08-08 | 70 | DOWNTREND | +8.4% | -5.0% | +0.059 |
-| Starlyn Caba | 2026-08-19 | 77 | UPTREND | +1.6% | +3.2% | +0.113 |
 | Cooper Ingle | 2026-05-21 | 28 | DOWNTREND | +7.3% | -23.7% | -0.137 |
 | Cooper Ingle | 2026-06-11 | 42 | DOWNTREND | +1.6% | -2.4% | -0.071 |
 | Cooper Ingle | 2026-07-18 | 56 | UPTREND | -8.2% | -0.4% | +0.143 |
@@ -415,7 +400,6 @@ The public feed supplied some grossly inconsistent catalog estimates. They are r
 - **Handelfry Encarnacion:** A, age 19: 14v14 K% 20.0%→7.4%, BB% 13.8%→11.8%, ISO 0.018→0.190; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-08-28. Collector interest and card price NOT validated.
 - **Jaison Chourio:** AA, age 21: 14v14 K% 26.1%→14.8%, BB% 15.9%→13.1%, ISO 0.018→0.096; Longer-window evidence conflicts with a shorter improvement. Up to 84 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.
 - **Andrew Fischer:** AA, age 22: 14v14 K% 37.5%→28.1%, BB% 5.4%→31.2%, ISO 0.440→0.419; Recent improvement is NOT confirmed by the 28-game comparison. Up to 56 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.
-- **Starlyn Caba:** A+, age 20: 14v14 K% 30.6%→25.0%, BB% 17.7%→21.7%, ISO 0.080→0.213; Recent improvement is NOT confirmed by the 28-game comparison. Up to 56 same-team games assessed. Last game 2026-08-25. Collector interest and card price NOT validated.
 - **Cooper Ingle:** AAA, age 24: 14v14 K% 32.8%→19.0%, BB% 28.4%→11.1%, ISO 0.000→0.232; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-09-20. Collector interest and card price NOT validated.
 - **Zach Ehrhard:** AAA, age 23: 14v14 K% 30.2%→16.7%, BB% 7.9%→10.6%, ISO 0.143→0.153; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-09-20. Collector interest and card price NOT validated.
 - **Cristofer Torin:** AA, age 21: 14v14 K% 12.3%→8.5%, BB% 4.6%→9.9%, ISO 0.200→0.206; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.

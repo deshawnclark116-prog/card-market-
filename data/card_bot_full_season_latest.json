@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-05",
-  "games_recorded": 8984,
+  "as_of": "2026-12-06",
+  "games_recorded": 9022,
   "note": "Click each history_path for all per-game records, 14-game blocks, 7-game checkpoints, phase events, season totals and team stints. Development phases are descriptive, not future-breakout or investment odds.",
   "player_count": 88,
   "players": [
@@ -1314,23 +1314,6 @@
       "season_pa": 187
     },
     {
-      "age": 20,
-      "current_direction": "UPTREND",
-      "development_phase": "REBOUNDING_AFTER_DOWNTREND",
-      "early_signal_now": true,
-      "first_game": "2026-04-04",
-      "first_observed_uptrend": "2026-06-24",
-      "games_available": 81,
-      "history_path": "data/card_bot_season_players/2026/806965.json",
-      "last_game": "2026-08-25",
-      "last_observed_downtrend": "2026-08-08",
-      "last_observed_uptrend": "2026-08-19",
-      "level": "A+",
-      "name": "Starlyn Caba",
-      "player_id": "806965",
-      "season_pa": 373
-    },
-    {
       "age": 19,
       "current_direction": "UPTREND",
       "development_phase": "REBOUNDING_AFTER_DOWNTREND",
@@ -1465,6 +1448,23 @@
       "name": "Xavier Neyens",
       "player_id": "815832",
       "season_pa": 466
+    },
+    {
+      "age": 19,
+      "current_direction": "MIXED",
+      "development_phase": "EARLIER_UPTREND_NOW_MIXED_OR_FLAT",
+      "early_signal_now": false,
+      "first_game": "2026-04-02",
+      "first_observed_uptrend": "2026-06-24",
+      "games_available": 119,
+      "history_path": "data/card_bot_season_players/2026/815931.json",
+      "last_game": "2026-09-05",
+      "last_observed_downtrend": null,
+      "last_observed_uptrend": "2026-06-24",
+      "level": "A",
+      "name": "Yolfran Castillo",
+      "player_id": "815931",
+      "season_pa": 542
     },
     {
       "age": 23,
