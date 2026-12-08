@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-08",
   "discovery": {
     "additional_upward_trajectories": [],
     "all_positive_development_names_count": 21,
     "all_skill_evidence_tier_counts": {
       "BUILDING_14_AND_28": 0,
-      "EARLY_14_ONLY": 9,
+      "EARLY_14_ONLY": 10,
       "LONG_HORIZON_CONFLICT": 1,
-      "SHORT_SPIKE_NOT_CONFIRMED": 10,
+      "SHORT_SPIKE_NOT_CONFIRMED": 9,
       "SUSTAINED_ACROSS_14_28_42": 1
     },
     "all_skill_improvement_candidates": [
@@ -177,6 +177,48 @@
         ]
       },
       {
+        "age": 20,
+        "card_buy_eligible": false,
+        "collector_hype_verified": false,
+        "evidence_tier": "EARLY_14_ONLY",
+        "full_season_phase": "CURRENT_UPTREND",
+        "games_tracked": 36,
+        "hype_note": "Already publicly ranked",
+        "last_game": "2026-09-06",
+        "level": "A",
+        "name": "Dax Kilby",
+        "player_id": "828076",
+        "public_top100_ranked": true,
+        "public_top100_status": "RANKED",
+        "short_window_after": {
+          "bb_pct": 0.3181818181818182,
+          "games": 14,
+          "hr": 2,
+          "iso": 0.2,
+          "k_pct": 0.16666666666666666,
+          "pa": 66
+        },
+        "short_window_before": {
+          "bb_pct": 0.22857142857142856,
+          "games": 14,
+          "hr": 1,
+          "iso": 0.1111111111111111,
+          "k_pct": 0.22857142857142856,
+          "pa": 70
+        },
+        "short_window_delta": {
+          "BB": 0.0896,
+          "ISO": 0.0889,
+          "K": -0.0619
+        },
+        "skill_score_not_probability": 58.0,
+        "supporting_metrics": [
+          "K",
+          "BB",
+          "ISO"
+        ]
+      },
+      {
         "age": 21,
         "card_buy_eligible": false,
         "collector_hype_verified": false,
@@ -337,48 +379,6 @@
         "skill_score_not_probability": 45.9,
         "supporting_metrics": [
           "K",
-          "ISO"
-        ]
-      },
-      {
-        "age": 21,
-        "card_buy_eligible": false,
-        "collector_hype_verified": false,
-        "evidence_tier": "SHORT_SPIKE_NOT_CONFIRMED",
-        "full_season_phase": "REBOUNDING_AFTER_DOWNTREND",
-        "games_tracked": 80,
-        "hype_note": "Not on checked Top-100; collector hype UNKNOWN",
-        "last_game": "2026-09-12",
-        "level": "AA",
-        "name": "Johanfran Garcia",
-        "player_id": "703190",
-        "public_top100_ranked": false,
-        "public_top100_status": "NOT_RANKED_CHECKED",
-        "short_window_after": {
-          "bb_pct": 0.125,
-          "games": 14,
-          "hr": 4,
-          "iso": 0.2727272727272727,
-          "k_pct": 0.296875,
-          "pa": 64
-        },
-        "short_window_before": {
-          "bb_pct": 0.07017543859649122,
-          "games": 14,
-          "hr": 2,
-          "iso": 0.1568627450980392,
-          "k_pct": 0.40350877192982454,
-          "pa": 57
-        },
-        "short_window_delta": {
-          "BB": 0.0548,
-          "ISO": 0.1159,
-          "K": -0.1066
-        },
-        "skill_score_not_probability": 45.8,
-        "supporting_metrics": [
-          "K",
-          "BB",
           "ISO"
         ]
       },
@@ -887,6 +887,12 @@
         "source": "https://prospectpulsev1.com/pipeline/"
       },
       {
+        "name": "Dax Kilby",
+        "reason": "Appears on published MLB Pipeline Top-100 aggregation",
+        "skill_score": 58.0,
+        "source": "https://prospectpulsev1.com/pipeline/"
+      },
+      {
         "name": "Walker Jenkins",
         "reason": "Appears on published MLB Pipeline Top-100 aggregation",
         "skill_score": 54.9,
@@ -923,25 +929,25 @@
         "source": "https://prospectpulsev1.com/pipeline/"
       }
     ],
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-08",
     "eligible_for_log_sampling": 88,
     "evidence_tier_counts": {
       "BUILDING_14_AND_28": 0,
       "EARLY_14_ONLY": 4,
       "LONG_HORIZON_CONFLICT": 1,
-      "SHORT_SPIKE_NOT_CONFIRMED": 7,
+      "SHORT_SPIKE_NOT_CONFIRMED": 6,
       "SUSTAINED_ACROSS_14_28_42": 0
     },
     "exposure_filter_source_available": true,
     "full_season_history_path": "data/card_bot_full_season_latest.json",
     "full_season_phase_counts": {
       "CURRENT_DOWNTREND": 2,
-      "CURRENT_UPTREND": 2,
+      "CURRENT_UPTREND": 3,
       "EARLIER_UPTREND_CURRENT_WINDOW_UNAVAILABLE": 19,
       "EARLIER_UPTREND_NOW_MIXED_OR_FLAT": 18,
       "INSUFFICIENT_RECENT_EVIDENCE": 6,
       "NO_UPTREND_DETECTED": 1,
-      "REBOUNDING_AFTER_DOWNTREND": 19,
+      "REBOUNDING_AFTER_DOWNTREND": 18,
       "REGRESSING_AFTER_UPTREND": 21
     },
     "full_season_player_histories": 88,
@@ -1714,12 +1720,12 @@
     "notes": "ALL available 2026 games tracked for each sampled hitter, with 14-game non-overlapping season blocks, 7-game checkpoints and rolling 7/14/28 snapshots. The existing nested 14v14/28v28/42v42 evidence gates remain. Promotions and >21-day layoffs split comparable stints, not raw history. 2026 offseason is retrospective; no backtest or calibrated prediction; card collector demand and exact price remain unverified.",
     "offseason": true,
     "pipeline": "PRE_HYPE_MILB_FULL_SEASON_TRAJECTORY_V2",
-    "prospects_after_recognition_exclusion": 12,
+    "prospects_after_recognition_exclusion": 11,
     "public_top100_source": "https://prospectpulsev1.com/pipeline/",
     "public_top100_source_available": true,
     "season": 2026,
     "season_stat_rows": 3527,
-    "total_player_games_recorded": 9022,
+    "total_player_games_recorded": 8978,
     "windows_per_side_games": [
       14,
       28,
@@ -1738,9 +1744,9 @@
       "all_positive_development_names_count": 21,
       "all_skill_evidence_tier_counts": {
         "BUILDING_14_AND_28": 0,
-        "EARLY_14_ONLY": 9,
+        "EARLY_14_ONLY": 10,
         "LONG_HORIZON_CONFLICT": 1,
-        "SHORT_SPIKE_NOT_CONFIRMED": 10,
+        "SHORT_SPIKE_NOT_CONFIRMED": 9,
         "SUSTAINED_ACROSS_14_28_42": 1
       },
       "all_skill_improvement_candidates": [
@@ -1910,6 +1916,48 @@
           ]
         },
         {
+          "age": 20,
+          "card_buy_eligible": false,
+          "collector_hype_verified": false,
+          "evidence_tier": "EARLY_14_ONLY",
+          "full_season_phase": "CURRENT_UPTREND",
+          "games_tracked": 36,
+          "hype_note": "Already publicly ranked",
+          "last_game": "2026-09-06",
+          "level": "A",
+          "name": "Dax Kilby",
+          "player_id": "828076",
+          "public_top100_ranked": true,
+          "public_top100_status": "RANKED",
+          "short_window_after": {
+            "bb_pct": 0.3181818181818182,
+            "games": 14,
+            "hr": 2,
+            "iso": 0.2,
+            "k_pct": 0.16666666666666666,
+            "pa": 66
+          },
+          "short_window_before": {
+            "bb_pct": 0.22857142857142856,
+            "games": 14,
+            "hr": 1,
+            "iso": 0.1111111111111111,
+            "k_pct": 0.22857142857142856,
+            "pa": 70
+          },
+          "short_window_delta": {
+            "BB": 0.0896,
+            "ISO": 0.0889,
+            "K": -0.0619
+          },
+          "skill_score_not_probability": 58.0,
+          "supporting_metrics": [
+            "K",
+            "BB",
+            "ISO"
+          ]
+        },
+        {
           "age": 21,
           "card_buy_eligible": false,
           "collector_hype_verified": false,
@@ -2070,48 +2118,6 @@
           "skill_score_not_probability": 45.9,
           "supporting_metrics": [
             "K",
-            "ISO"
-          ]
-        },
-        {
-          "age": 21,
-          "card_buy_eligible": false,
-          "collector_hype_verified": false,
-          "evidence_tier": "SHORT_SPIKE_NOT_CONFIRMED",
-          "full_season_phase": "REBOUNDING_AFTER_DOWNTREND",
-          "games_tracked": 80,
-          "hype_note": "Not on checked Top-100; collector hype UNKNOWN",
-          "last_game": "2026-09-12",
-          "level": "AA",
-          "name": "Johanfran Garcia",
-          "player_id": "703190",
-          "public_top100_ranked": false,
-          "public_top100_status": "NOT_RANKED_CHECKED",
-          "short_window_after": {
-            "bb_pct": 0.125,
-            "games": 14,
-            "hr": 4,
-            "iso": 0.2727272727272727,
-            "k_pct": 0.296875,
-            "pa": 64
-          },
-          "short_window_before": {
-            "bb_pct": 0.07017543859649122,
-            "games": 14,
-            "hr": 2,
-            "iso": 0.1568627450980392,
-            "k_pct": 0.40350877192982454,
-            "pa": 57
-          },
-          "short_window_delta": {
-            "BB": 0.0548,
-            "ISO": 0.1159,
-            "K": -0.1066
-          },
-          "skill_score_not_probability": 45.8,
-          "supporting_metrics": [
-            "K",
-            "BB",
             "ISO"
           ]
         },
@@ -2620,6 +2626,12 @@
           "source": "https://prospectpulsev1.com/pipeline/"
         },
         {
+          "name": "Dax Kilby",
+          "reason": "Appears on published MLB Pipeline Top-100 aggregation",
+          "skill_score": 58.0,
+          "source": "https://prospectpulsev1.com/pipeline/"
+        },
+        {
           "name": "Walker Jenkins",
           "reason": "Appears on published MLB Pipeline Top-100 aggregation",
           "skill_score": 54.9,
@@ -2656,25 +2668,25 @@
           "source": "https://prospectpulsev1.com/pipeline/"
         }
       ],
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-08",
       "eligible_for_log_sampling": 88,
       "evidence_tier_counts": {
         "BUILDING_14_AND_28": 0,
         "EARLY_14_ONLY": 4,
         "LONG_HORIZON_CONFLICT": 1,
-        "SHORT_SPIKE_NOT_CONFIRMED": 7,
+        "SHORT_SPIKE_NOT_CONFIRMED": 6,
         "SUSTAINED_ACROSS_14_28_42": 0
       },
       "exposure_filter_source_available": true,
       "full_season_history_path": "data/card_bot_full_season_latest.json",
       "full_season_phase_counts": {
         "CURRENT_DOWNTREND": 2,
-        "CURRENT_UPTREND": 2,
+        "CURRENT_UPTREND": 3,
         "EARLIER_UPTREND_CURRENT_WINDOW_UNAVAILABLE": 19,
         "EARLIER_UPTREND_NOW_MIXED_OR_FLAT": 18,
         "INSUFFICIENT_RECENT_EVIDENCE": 6,
         "NO_UPTREND_DETECTED": 1,
-        "REBOUNDING_AFTER_DOWNTREND": 19,
+        "REBOUNDING_AFTER_DOWNTREND": 18,
         "REGRESSING_AFTER_UPTREND": 21
       },
       "full_season_player_histories": 88,
@@ -3447,12 +3459,12 @@
       "notes": "ALL available 2026 games tracked for each sampled hitter, with 14-game non-overlapping season blocks, 7-game checkpoints and rolling 7/14/28 snapshots. The existing nested 14v14/28v28/42v42 evidence gates remain. Promotions and >21-day layoffs split comparable stints, not raw history. 2026 offseason is retrospective; no backtest or calibrated prediction; card collector demand and exact price remain unverified.",
       "offseason": true,
       "pipeline": "PRE_HYPE_MILB_FULL_SEASON_TRAJECTORY_V2",
-      "prospects_after_recognition_exclusion": 12,
+      "prospects_after_recognition_exclusion": 11,
       "public_top100_source": "https://prospectpulsev1.com/pipeline/",
       "public_top100_source_available": true,
       "season": 2026,
       "season_stat_rows": 3527,
-      "total_player_games_recorded": 9022,
+      "total_player_games_recorded": 8978,
       "windows_per_side_games": [
         14,
         28,
@@ -3463,9 +3475,9 @@
     "hype_note": "No Google-search percentage is used to classify a prospect as quiet. Top-100 ranking membership is only evidence of already-publicized prospects. Paper buys require card-specific market validation.",
     "last_error": null,
     "no_accounts": true,
-    "players_checked": 12,
+    "players_checked": 11,
     "provider": "CardPricer anonymous public API (NO KEY)",
-    "requests_used": 14
+    "requests_used": 13
   },
   "note": "PRE-HYPE PROSPECT RADAR. The GitHub-readable index data/card_bot_full_season_latest.json links to a full per-player game-log, block and rolling-checkpoint history. This is not proof of low card hype, affordable prices or a future breakout; no unverified paper buy.",
   "paper_buys_today": [],
@@ -3574,7 +3586,7 @@
       "reason": "A, age 18: 14v14 K% 27.9%\u219215.9%, BB% 18.0%\u219220.6%, ISO 0.163\u21920.400; Only the short horizon is testable; NOT yet confirmed. Up to 28 same-team games assessed. Last game 2026-09-06. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "current_direction": "UPTREND",
         "development_phase": "CURRENT_UPTREND",
         "first_game": "2026-05-02",
@@ -4026,7 +4038,7 @@
       "reason": "A, age 20: 14v14 K% 20.8%\u21929.3%, BB% 17.0%\u219218.5%, ISO 0.140\u21920.262; Only the short horizon is testable; NOT yet confirmed. Up to 28 same-team games assessed. Last game 2026-09-06. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-05-02",
@@ -4468,7 +4480,7 @@
       "reason": "AAA, age 23: 14v14 K% 28.1%\u219219.4%, BB% 14.1%\u219210.4%, ISO 0.096\u21920.167; Only the short horizon is testable; NOT yet confirmed. Up to 28 same-team games assessed. Last game 2026-09-19. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-04",
@@ -5092,7 +5104,7 @@
       "reason": "AA, age 22: 14v14 K% 30.3%\u219221.2%, BB% 12.1%\u219213.6%, ISO 0.161\u21920.148; Only the short horizon is testable; NOT yet confirmed. Up to 28 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-04",
@@ -5593,487 +5605,6 @@
       "time_context": "OFFSEASON_REVIEW"
     },
     {
-      "age": 21,
-      "breakout_score_not_probability": 45.8,
-      "checks": [],
-      "collector_hype_status": "NOT MEASURED",
-      "deal_score_not_probability": null,
-      "early_signal": {
-        "bb_delta": 0.0548,
-        "comparisons": {
-          "14": {
-            "confirmed": true,
-            "delta": {
-              "BB": 0.0548,
-              "ISO": 0.1159,
-              "K": -0.1066
-            },
-            "direction_support": {
-              "BB": 0.829,
-              "ISO": 0.818,
-              "K": 0.873
-            },
-            "games_per_window": 14,
-            "last_date": "2026-09-12",
-            "new": {
-              "bb_pct": 0.125,
-              "games": 14,
-              "hr": 4,
-              "iso": 0.2727272727272727,
-              "k_pct": 0.296875,
-              "pa": 64
-            },
-            "note": "Nested, overlapping horizons; direction support is descriptive, NOT a calibrated future-breakout probability.",
-            "observed_improvements": [
-              "K",
-              "BB",
-              "ISO"
-            ],
-            "old": {
-              "bb_pct": 0.07017543859649122,
-              "games": 14,
-              "hr": 2,
-              "iso": 0.1568627450980392,
-              "k_pct": 0.40350877192982454,
-              "pa": 57
-            },
-            "positive_metric_count": 3,
-            "start_date": "2026-07-11",
-            "status": "AVAILABLE",
-            "supported_metric_count": 3,
-            "supporting_metrics": [
-              "K",
-              "BB",
-              "ISO"
-            ],
-            "team": "546"
-          },
-          "28": {
-            "confirmed": false,
-            "delta": {
-              "BB": 0.0661,
-              "ISO": 0.0532,
-              "K": 0.0909
-            },
-            "direction_support": {
-              "BB": 0.976,
-              "ISO": 0.708,
-              "K": 0.066
-            },
-            "games_per_window": 28,
-            "last_date": "2026-09-12",
-            "new": {
-              "bb_pct": 0.09917355371900827,
-              "games": 28,
-              "hr": 6,
-              "iso": 0.2169811320754717,
-              "k_pct": 0.34710743801652894,
-              "pa": 121
-            },
-            "note": "Nested, overlapping horizons; direction support is descriptive, NOT a calibrated future-breakout probability.",
-            "observed_improvements": [
-              "BB"
-            ],
-            "old": {
-              "bb_pct": 0.03305785123966942,
-              "games": 28,
-              "hr": 4,
-              "iso": 0.16379310344827586,
-              "k_pct": 0.256198347107438,
-              "pa": 121
-            },
-            "positive_metric_count": 1,
-            "start_date": "2026-05-30",
-            "status": "AVAILABLE",
-            "supported_metric_count": 1,
-            "supporting_metrics": [
-              "BB"
-            ],
-            "team": "546"
-          },
-          "42": {
-            "games_available": 80,
-            "games_per_window": 42,
-            "status": "INSUFFICIENT_GAMES"
-          }
-        },
-        "evidence_tier": "SHORT_SPIKE_NOT_CONFIRMED",
-        "evidence_tier_order": 0,
-        "games_in_history": 80,
-        "iso_delta": 0.1159,
-        "k_delta": -0.1066,
-        "last_game": "2026-09-12",
-        "max_comparison_games": 56,
-        "new": {
-          "bb_pct": 0.125,
-          "games": 14,
-          "hr": 4,
-          "iso": 0.2727272727272727,
-          "k_pct": 0.296875,
-          "pa": 64
-        },
-        "old": {
-          "bb_pct": 0.07017543859649122,
-          "games": 14,
-          "hr": 2,
-          "iso": 0.1568627450980392,
-          "k_pct": 0.40350877192982454,
-          "pa": 57
-        },
-        "phase": "OFFSEASON_REVIEW",
-        "reason": "AA, age 21: 14v14 K% 40.4%\u219229.7%, BB% 7.0%\u219212.5%, ISO 0.157\u21920.273; Recent improvement is NOT confirmed by the 28-game comparison. Up to 56 same-team games assessed. Last game 2026-09-12. Collector interest and card price NOT validated.",
-        "sample_warning": "Direction-support numbers describe sampled changes only; windows overlap; no calibrated future-breakout or persistence probability. Offseason data is stale.",
-        "score": 45.8
-      },
-      "hype_pct": null,
-      "level": "AA",
-      "market_exposure": "NOT ON CHECKED TOP-100 \u2014 HOBBY HYPE UNKNOWN",
-      "name": "Johanfran Garcia",
-      "player_id": "703190",
-      "position": "BAT",
-      "price_trend": null,
-      "rank": 5,
-      "reason": "AA, age 21: 14v14 K% 40.4%\u219229.7%, BB% 7.0%\u219212.5%, ISO 0.157\u21920.273; Recent improvement is NOT confirmed by the 28-game comparison. Up to 56 same-team games assessed. Last game 2026-09-12. Collector interest and card price NOT validated.",
-      "search_interest_vs_aaron_judge_pct": null,
-      "season_trajectory": {
-        "as_of": "2026-12-06",
-        "current_direction": "UPTREND",
-        "development_phase": "REBOUNDING_AFTER_DOWNTREND",
-        "first_game": "2026-04-21",
-        "first_observed_uptrend": "2026-09-06",
-        "games_available": 80,
-        "last_game": "2026-09-12",
-        "last_observed_downtrend": "2026-07-30",
-        "last_observed_uptrend": "2026-09-06",
-        "latest_window_status": "AVAILABLE",
-        "method": "FULL_SEASON_CHRONOLOGY_V1",
-        "observed_downtrend_checkpoints": 2,
-        "observed_uptrend_checkpoints": 2,
-        "phase_events": [
-          {
-            "as_of": "2026-06-03",
-            "deltas": {
-              "BB": -0.0172,
-              "ISO": -0.0616,
-              "K": 0.0116
-            },
-            "direction": "DOWNTREND",
-            "down_metrics": [
-              "BB",
-              "ISO"
-            ],
-            "season_game": 28,
-            "stint": 1,
-            "stint_game": 28,
-            "type": "OBSERVED_WINDOW_DIRECTION_NOT_FUTURE_FORECAST",
-            "up_metrics": []
-          },
-          {
-            "as_of": "2026-07-30",
-            "deltas": {
-              "BB": -0.029,
-              "ISO": -0.0907,
-              "K": 0.0201
-            },
-            "direction": "DOWNTREND",
-            "down_metrics": [
-              "BB",
-              "ISO"
-            ],
-            "season_game": 56,
-            "stint": 1,
-            "stint_game": 56,
-            "type": "OBSERVED_WINDOW_DIRECTION_NOT_FUTURE_FORECAST",
-            "up_metrics": []
-          },
-          {
-            "as_of": "2026-09-06",
-            "deltas": {
-              "BB": 0.1223,
-              "ISO": 0.0151,
-              "K": -0.112
-            },
-            "direction": "UPTREND",
-            "down_metrics": [],
-            "season_game": 77,
-            "stint": 1,
-            "stint_game": 77,
-            "type": "OBSERVED_WINDOW_DIRECTION_NOT_FUTURE_FORECAST",
-            "up_metrics": [
-              "K",
-              "BB"
-            ]
-          }
-        ],
-        "player_id": "703190",
-        "recent_window": {
-          "after": {
-            "ab": 55,
-            "avg": 0.3091,
-            "bb": 8,
-            "bb_pct": 0.125,
-            "doubles": 3,
-            "games": 14,
-            "hits": 17,
-            "hr": 4,
-            "iso": 0.2727,
-            "k": 19,
-            "k_pct": 0.2969,
-            "obp": 0.4062,
-            "ops": 0.9881,
-            "pa": 64,
-            "slg": 0.5818,
-            "triples": 0
-          },
-          "before": {
-            "ab": 51,
-            "avg": 0.1961,
-            "bb": 4,
-            "bb_pct": 0.0702,
-            "doubles": 2,
-            "games": 14,
-            "hits": 10,
-            "hr": 2,
-            "iso": 0.1569,
-            "k": 23,
-            "k_pct": 0.4035,
-            "obp": 0.2632,
-            "ops": 0.6161,
-            "pa": 57,
-            "slg": 0.3529,
-            "triples": 0
-          },
-          "deltas": {
-            "BB": 0.0548,
-            "ISO": 0.1158,
-            "K": -0.1066
-          },
-          "direction": "UPTREND",
-          "down_metrics": [],
-          "method": "2-of-3 raw K/BB/ISO deltas, NOT a probability",
-          "status": "AVAILABLE",
-          "up_metrics": [
-            "K",
-            "BB",
-            "ISO"
-          ]
-        },
-        "season": {
-          "ab": 320,
-          "avg": 0.2844,
-          "bb": 22,
-          "bb_pct": 0.0632,
-          "doubles": 13,
-          "games": 80,
-          "hits": 91,
-          "hr": 18,
-          "iso": 0.2094,
-          "k": 103,
-          "k_pct": 0.296,
-          "obp": 0.3391,
-          "ops": 0.8328,
-          "pa": 348,
-          "slg": 0.4938,
-          "triples": 0
-        },
-        "season_blocks": [
-          {
-            "first_date": "2026-04-21",
-            "game_end": 14,
-            "game_start": 1,
-            "last_date": "2026-05-14",
-            "partial": false,
-            "stats": {
-              "ab": 56,
-              "avg": 0.1964,
-              "bb": 4,
-              "bb_pct": 0.0656,
-              "doubles": 1,
-              "games": 14,
-              "hits": 11,
-              "hr": 5,
-              "iso": 0.2857,
-              "k": 17,
-              "k_pct": 0.2787,
-              "obp": 0.2623,
-              "ops": 0.7444,
-              "pa": 61,
-              "slg": 0.4821,
-              "triples": 0
-            },
-            "stint": 1,
-            "team": "546"
-          },
-          {
-            "first_date": "2026-05-15",
-            "game_end": 28,
-            "game_start": 15,
-            "last_date": "2026-06-03",
-            "partial": false,
-            "stats": {
-              "ab": 58,
-              "avg": 0.3276,
-              "bb": 3,
-              "bb_pct": 0.0484,
-              "doubles": 1,
-              "games": 14,
-              "hits": 19,
-              "hr": 4,
-              "iso": 0.2241,
-              "k": 18,
-              "k_pct": 0.2903,
-              "obp": 0.371,
-              "ops": 0.9227,
-              "pa": 62,
-              "slg": 0.5517,
-              "triples": 0
-            },
-            "stint": 1,
-            "team": "546"
-          },
-          {
-            "first_date": "2026-06-04",
-            "game_end": 42,
-            "game_start": 29,
-            "last_date": "2026-06-25",
-            "partial": false,
-            "stats": {
-              "ab": 60,
-              "avg": 0.4,
-              "bb": 3,
-              "bb_pct": 0.0469,
-              "doubles": 5,
-              "games": 14,
-              "hits": 24,
-              "hr": 2,
-              "iso": 0.1833,
-              "k": 17,
-              "k_pct": 0.2656,
-              "obp": 0.4375,
-              "ops": 1.0208,
-              "pa": 64,
-              "slg": 0.5833,
-              "triples": 0
-            },
-            "stint": 1,
-            "team": "546"
-          },
-          {
-            "first_date": "2026-06-26",
-            "game_end": 56,
-            "game_start": 43,
-            "last_date": "2026-07-30",
-            "partial": false,
-            "stats": {
-              "ab": 54,
-              "avg": 0.2222,
-              "bb": 1,
-              "bb_pct": 0.0179,
-              "doubles": 2,
-              "games": 14,
-              "hits": 12,
-              "hr": 1,
-              "iso": 0.0926,
-              "k": 16,
-              "k_pct": 0.2857,
-              "obp": 0.25,
-              "ops": 0.5648,
-              "pa": 56,
-              "slg": 0.3148,
-              "triples": 0
-            },
-            "stint": 1,
-            "team": "546"
-          },
-          {
-            "first_date": "2026-08-01",
-            "game_end": 70,
-            "game_start": 57,
-            "last_date": "2026-08-27",
-            "partial": false,
-            "stats": {
-              "ab": 52,
-              "avg": 0.25,
-              "bb": 5,
-              "bb_pct": 0.0847,
-              "doubles": 1,
-              "games": 14,
-              "hits": 13,
-              "hr": 2,
-              "iso": 0.1346,
-              "k": 18,
-              "k_pct": 0.3051,
-              "obp": 0.322,
-              "ops": 0.7066,
-              "pa": 59,
-              "slg": 0.3846,
-              "triples": 0
-            },
-            "stint": 1,
-            "team": "546"
-          },
-          {
-            "first_date": "2026-08-29",
-            "game_end": 80,
-            "game_start": 71,
-            "last_date": "2026-09-12",
-            "partial": true,
-            "stats": {
-              "ab": 40,
-              "avg": 0.3,
-              "bb": 6,
-              "bb_pct": 0.1304,
-              "doubles": 3,
-              "games": 10,
-              "hits": 12,
-              "hr": 4,
-              "iso": 0.375,
-              "k": 17,
-              "k_pct": 0.3696,
-              "obp": 0.3913,
-              "ops": 1.0663,
-              "pa": 46,
-              "slg": 0.675,
-              "triples": 0
-            },
-            "stint": 1,
-            "team": "546"
-          }
-        ],
-        "source_caution": "All available qualifying game logs through as_of; history blocks include promotions but comparisons do not cross teams/gaps. Changes are descriptive, NOT independently validated future-breakout signals or card-price predictions.",
-        "stints": [
-          {
-            "first_game": "2026-04-21",
-            "games": 80,
-            "last_game": "2026-09-12",
-            "reason_started": "SEASON_START",
-            "stats": {
-              "ab": 320,
-              "avg": 0.2844,
-              "bb": 22,
-              "bb_pct": 0.0632,
-              "doubles": 13,
-              "games": 80,
-              "hits": 91,
-              "hr": 18,
-              "iso": 0.2094,
-              "k": 103,
-              "k_pct": 0.296,
-              "obp": 0.3391,
-              "ops": 0.8328,
-              "pa": 348,
-              "slg": 0.4938,
-              "triples": 0
-            },
-            "stint": 1,
-            "team": "546"
-          }
-        ],
-        "teams_or_stints": 1
-      },
-      "time_context": "OFFSEASON_REVIEW"
-    },
-    {
       "age": 19,
       "breakout_score_not_probability": 42.4,
       "checks": [],
@@ -6241,11 +5772,11 @@
       "player_id": "821136",
       "position": "BAT",
       "price_trend": null,
-      "rank": 6,
+      "rank": 5,
       "reason": "A, age 19: 14v14 K% 20.0%\u21927.4%, BB% 13.8%\u219211.8%, ISO 0.018\u21920.190; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-08-28. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-03",
@@ -6855,11 +6386,11 @@
       "player_id": "702693",
       "position": "BAT",
       "price_trend": null,
-      "rank": 7,
+      "rank": 6,
       "reason": "AA, age 21: 14v14 K% 26.1%\u219214.8%, BB% 15.9%\u219213.1%, ISO 0.018\u21920.096; Longer-window evidence conflicts with a shorter improvement. Up to 84 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-02",
@@ -7444,11 +6975,11 @@
       "player_id": "702652",
       "position": "BAT",
       "price_trend": null,
-      "rank": 8,
+      "rank": 7,
       "reason": "AA, age 22: 14v14 K% 37.5%\u219228.1%, BB% 5.4%\u219231.2%, ISO 0.440\u21920.419; Recent improvement is NOT confirmed by the 28-game comparison. Up to 56 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-04",
@@ -8157,11 +7688,11 @@
       "player_id": "694876",
       "position": "BAT",
       "price_trend": null,
-      "rank": 9,
+      "rank": 8,
       "reason": "AAA, age 24: 14v14 K% 32.8%\u219219.0%, BB% 28.4%\u219211.1%, ISO 0.000\u21920.232; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-09-20. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-03-27",
@@ -8781,11 +8312,11 @@
       "player_id": "701394",
       "position": "BAT",
       "price_trend": null,
-      "rank": 10,
+      "rank": 9,
       "reason": "AAA, age 23: 14v14 K% 30.2%\u219216.7%, BB% 7.9%\u219210.6%, ISO 0.143\u21920.153; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-09-20. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-03-27",
@@ -9509,11 +9040,11 @@
       "player_id": "800198",
       "position": "BAT",
       "price_trend": null,
-      "rank": 11,
+      "rank": 10,
       "reason": "AA, age 21: 14v14 K% 12.3%\u21928.5%, BB% 4.6%\u21929.9%, ISO 0.200\u21920.206; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-03",
@@ -10211,11 +9742,11 @@
       "player_id": "800169",
       "position": "BAT",
       "price_trend": null,
-      "rank": 12,
+      "rank": 11,
       "reason": "AA, age 21: 14v14 K% 17.5%\u219214.0%, BB% 14.0%\u21928.8%, ISO 0.167\u21920.260; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.",
       "search_interest_vs_aaron_judge_pct": null,
       "season_trajectory": {
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "current_direction": "UPTREND",
         "development_phase": "REBOUNDING_AFTER_DOWNTREND",
         "first_game": "2026-04-02",
@@ -10740,11 +10271,11 @@
       "time_context": "OFFSEASON_REVIEW"
     }
   ],
-  "players_screened": 12,
+  "players_screened": 11,
   "portfolio": {
     "cash_remaining_usd": 100.0,
     "days_recorded": 0,
-    "ends_on": "2027-01-05",
+    "ends_on": "2027-01-07",
     "important": "Estimated liquidation is NOT realized profit and assumes a buyer exists at the recent sold median. All entries are simulated fills from active listing snapshots where available; last valuation may be up to 7 days old. No real transaction occurs.",
     "indicative_net_liquidation_usd": 100.0,
     "indicative_return_pct": 0.0,
@@ -10753,7 +10284,7 @@
     "number_of_paper_buys": 0,
     "positions": [],
     "stale_or_unverified_marks": 0,
-    "started_on": "2026-12-06",
+    "started_on": "2026-12-08",
     "status": "IN_PROGRESS"
   },
   "source": "Official MiLB early skill-change detector + public card identities",

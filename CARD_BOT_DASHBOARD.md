@@ -1,6 +1,6 @@
 # Card Bot — Daily Scouting Board
 
-**Last scan:** 2026-12-06 | **Status:** EARLY_SKILL_WATCHLIST_OFFSEASON_NO_BUYS
+**Last scan:** 2026-12-08 | **Status:** EARLY_SKILL_WATCHLIST_OFFSEASON_NO_BUYS
 
 **Paper-only experiment:** unverified catalog dollar values are HIDDEN. A verified same-card sale median is NOT an active offer. A player skill-change score is NOT an investment score.
 
@@ -12,7 +12,7 @@
 
 - Cash remaining: **USD 100.00**
 - Paper purchases recorded: **0**
-- Players considered today: **12**
+- Players considered today: **11**
 - Estimated net liquidation, not realized: **USD 100.00**
 
 ## Paper holdings
@@ -30,11 +30,11 @@
 - Skill-change candidates: **21**
 - Full-season tracking: **every available game** from first to last in a sampled player's season, including earlier streaks, slumps, rebounds and team changes
 - Players with complete development histories: **88**
-- Individual game observations retained: **9022**
+- Individual game observations retained: **8978**
 - Compare all-season 14-game blocks plus **rolling 7/14/28-game checkpoints**, saved every seven games and at the last game
 - Separate most recent comparison periods: **14v14, 28v28, 42v42** (up to 84 recent games); those overlapping horizons do not determine the entire seasonal history
 - [**Open the full-season index**](data/card_bot_full_season_latest.json) to find one readable JSON file per player (all games, rolling checkpoints, phase events)
-- Evidence tiers: **{'SUSTAINED_ACROSS_14_28_42': 0, 'BUILDING_14_AND_28': 0, 'EARLY_14_ONLY': 4, 'SHORT_SPIKE_NOT_CONFIRMED': 7, 'LONG_HORIZON_CONFLICT': 1}**
+- Evidence tiers: **{'SUSTAINED_ACROSS_14_28_42': 0, 'BUILDING_14_AND_28': 0, 'EARLY_14_ONLY': 4, 'SHORT_SPIKE_NOT_CONFIRMED': 6, 'LONG_HORIZON_CONFLICT': 1}**
 - Levels unavailable: **none**
 - Major-league exposure filter: **available**
 - A skill-change signal is NOT proof of low card-market hype or a fair card price.
@@ -52,11 +52,11 @@
 | 2 | [Demetrio Crisantes](data/card_bot_season_players/2026/702679.json) | 22 / AAA | 91 | 63.4 | K -16.6% / BB +10.3% / ISO +0.093 | EARLY 14 ONLY | RANKED — not a quiet-card claim |
 | 3 | [Taitn Gray](data/card_bot_season_players/2026/828685.json) | 19 / A | 81 | 63.2 | K -9.2% / BB +9.3% / ISO +0.109 | EARLY 14 ONLY | RANKED — not a quiet-card claim |
 | 4 | [Sebastian Dos Santos](data/card_bot_season_players/2026/829741.json) | 18 / A | 82 | 62.8 | K -12.0% / BB +2.6% / ISO +0.237 | EARLY 14 ONLY | Unranked on checked Top-100; hobby hype unknown |
-| 5 | [Walker Jenkins](data/card_bot_season_players/2026/805805.json) | 21 / AAA | 73 | 54.9 | K -2.1% / BB +9.0% / ISO +0.199 | EARLY 14 ONLY | RANKED — not a quiet-card claim |
-| 6 | [Luis Escudero](data/card_bot_season_players/2026/806884.json) | 20 / A | 58 | 54.2 | K -11.5% / BB +1.5% / ISO +0.122 | EARLY 14 ONLY | Unranked on checked Top-100; hobby hype unknown |
-| 7 | [Lazaro Montes](data/card_bot_season_players/2026/703155.json) | 22 / AAA | 123 | 53.2 | K -8.7% / BB +7.3% / ISO -0.187 | EARLY 14 ONLY | RANKED — not a quiet-card claim |
-| 8 | [Cam Cannarella](data/card_bot_season_players/2026/703448.json) | 23 / AAA | 98 | 45.9 | K -8.7% / BB -3.6% / ISO +0.070 | EARLY 14 ONLY | Unranked on checked Top-100; hobby hype unknown |
-| 9 | [Johanfran Garcia](data/card_bot_season_players/2026/703190.json) | 21 / AA | 80 | 45.8 | K -10.7% / BB +5.5% / ISO +0.116 | SHORT SPIKE NOT CONFIRMED | Unranked on checked Top-100; hobby hype unknown |
+| 5 | [Dax Kilby](data/card_bot_season_players/2026/828076.json) | 20 / A | 36 | 58.0 | K -6.2% / BB +9.0% / ISO +0.089 | EARLY 14 ONLY | RANKED — not a quiet-card claim |
+| 6 | [Walker Jenkins](data/card_bot_season_players/2026/805805.json) | 21 / AAA | 73 | 54.9 | K -2.1% / BB +9.0% / ISO +0.199 | EARLY 14 ONLY | RANKED — not a quiet-card claim |
+| 7 | [Luis Escudero](data/card_bot_season_players/2026/806884.json) | 20 / A | 58 | 54.2 | K -11.5% / BB +1.5% / ISO +0.122 | EARLY 14 ONLY | Unranked on checked Top-100; hobby hype unknown |
+| 8 | [Lazaro Montes](data/card_bot_season_players/2026/703155.json) | 22 / AAA | 123 | 53.2 | K -8.7% / BB +7.3% / ISO -0.187 | EARLY 14 ONLY | RANKED — not a quiet-card claim |
+| 9 | [Cam Cannarella](data/card_bot_season_players/2026/703448.json) | 23 / AAA | 98 | 45.9 | K -8.7% / BB -3.6% / ISO +0.070 | EARLY 14 ONLY | Unranked on checked Top-100; hobby hype unknown |
 | 10 | [Josh Adamczewski](data/card_bot_season_players/2026/815304.json) | 21 / AA | 114 | 44.7 | K -13.1% / BB +16.9% / ISO +0.072 | SHORT SPIKE NOT CONFIRMED | RANKED — not a quiet-card claim |
 | 11 | [Jesús Made](data/card_bot_season_players/2026/815908.json) | 19 / AA | 122 | 43.5 | K -12.2% / BB +2.9% / ISO +0.130 | SHORT SPIKE NOT CONFIRMED | RANKED — not a quiet-card claim |
 | 12 | [Josiah Ragsdale](data/card_bot_season_players/2026/828824.json) | 22 / AA | 116 | 43.3 | K -9.1% / BB +1.5% / ISO -0.013 | EARLY 14 ONLY | Unranked on checked Top-100; hobby hype unknown |
@@ -79,6 +79,7 @@ These players passed some raw skill-change checks, but are already publicly rank
 | Edward Florentino | 67.6 | [Already on a published Top-100 list](https://prospectpulsev1.com/pipeline/) |
 | Demetrio Crisantes | 63.4 | [Already on a published Top-100 list](https://prospectpulsev1.com/pipeline/) |
 | Taitn Gray | 63.2 | [Already on a published Top-100 list](https://prospectpulsev1.com/pipeline/) |
+| Dax Kilby | 58.0 | [Already on a published Top-100 list](https://prospectpulsev1.com/pipeline/) |
 | Walker Jenkins | 54.9 | [Already on a published Top-100 list](https://prospectpulsev1.com/pipeline/) |
 | Lazaro Montes | 53.2 | [Already on a published Top-100 list](https://prospectpulsev1.com/pipeline/) |
 | Franklin Arias | 32.7 | [Already on a published Top-100 list](https://prospectpulsev1.com/pipeline/) |
@@ -95,11 +96,11 @@ These phase counts include **all sampled hitters**, not merely today's top break
 |---|---:|
 | REGRESSING AFTER UPTREND | 21 |
 | EARLIER UPTREND CURRENT WINDOW UNAVAILABLE | 19 |
-| REBOUNDING AFTER DOWNTREND | 19 |
 | EARLIER UPTREND NOW MIXED OR FLAT | 18 |
+| REBOUNDING AFTER DOWNTREND | 18 |
 | INSUFFICIENT RECENT EVIDENCE | 6 |
+| CURRENT UPTREND | 3 |
 | CURRENT DOWNTREND | 2 |
-| CURRENT UPTREND | 2 |
 | NO UPTREND DETECTED | 1 |
 
 
@@ -135,8 +136,8 @@ More histories (38) are in the full-season JSON.
 ## Live pricing diagnostics
 
 - Provider: **[CardPricer public anonymous API](https://cardpricer.co)** (no key/account)
-- HTTP requests this scan: **14**
-- MLB players checked for public cards: **12**
+- HTTP requests this scan: **13**
+- MLB players checked for public cards: **11**
 - Catalog cards discovered: **2**
 - Exact variant prices with >=5 independently title-matched sales: **0**
 - Feed status: **No API error reported**
@@ -156,14 +157,13 @@ No paper holdings yet.
 | 2 | Luis Escudero | A | 20 | 58 | REBOUNDING AFTER DOWNTREND | EARLY — not confirmed | 54.2 | [Full season](data/card_bot_season_players/2026/806884.json) |
 | 3 | Cam Cannarella | AAA | 23 | 98 | REBOUNDING AFTER DOWNTREND | EARLY — not confirmed | 45.9 | [Full season](data/card_bot_season_players/2026/703448.json) |
 | 4 | Josiah Ragsdale | AA | 22 | 116 | REBOUNDING AFTER DOWNTREND | EARLY — not confirmed | 43.3 | [Full season](data/card_bot_season_players/2026/828824.json) |
-| 5 | Johanfran Garcia | AA | 21 | 80 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 45.8 | [Full season](data/card_bot_season_players/2026/703190.json) |
-| 6 | Handelfry Encarnacion | A | 19 | 111 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 42.4 | [Full season](data/card_bot_season_players/2026/821136.json) |
-| 7 | Jaison Chourio | AA | 21 | 115 | REBOUNDING AFTER DOWNTREND | LONG WINDOW CONFLICT | 39.7 | [Full season](data/card_bot_season_players/2026/702693.json) |
-| 8 | Andrew Fischer | AA | 22 | 126 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 38.6 | [Full season](data/card_bot_season_players/2026/702652.json) |
-| 9 | Cooper Ingle | AAA | 24 | 104 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 37.7 | [Full season](data/card_bot_season_players/2026/694876.json) |
-| 10 | Zach Ehrhard | AAA | 23 | 138 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 35.0 | [Full season](data/card_bot_season_players/2026/701394.json) |
-| 11 | Cristofer Torin | AA | 21 | 118 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 28.8 | [Full season](data/card_bot_season_players/2026/800198.json) |
-| 12 | Aroon Escobar | AA | 21 | 132 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 25.2 | [Full season](data/card_bot_season_players/2026/800169.json) |
+| 5 | Handelfry Encarnacion | A | 19 | 111 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 42.4 | [Full season](data/card_bot_season_players/2026/821136.json) |
+| 6 | Jaison Chourio | AA | 21 | 115 | REBOUNDING AFTER DOWNTREND | LONG WINDOW CONFLICT | 39.7 | [Full season](data/card_bot_season_players/2026/702693.json) |
+| 7 | Andrew Fischer | AA | 22 | 126 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 38.6 | [Full season](data/card_bot_season_players/2026/702652.json) |
+| 8 | Cooper Ingle | AAA | 24 | 104 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 37.7 | [Full season](data/card_bot_season_players/2026/694876.json) |
+| 9 | Zach Ehrhard | AAA | 23 | 138 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 35.0 | [Full season](data/card_bot_season_players/2026/701394.json) |
+| 10 | Cristofer Torin | AA | 21 | 118 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 28.8 | [Full season](data/card_bot_season_players/2026/800198.json) |
+| 11 | Aroon Escobar | AA | 21 | 132 | REBOUNDING AFTER DOWNTREND | SHORT SPIKE — not confirmed | 25.2 | [Full season](data/card_bot_season_players/2026/800169.json) |
 
 ## Multi-window skill evidence — fluke or sustained?
 
@@ -183,9 +183,6 @@ Each row compares the most recent N games against the **immediately preceding N 
 | Josiah Ragsdale | 14 vs 14 (66/66 PA) | 30.3% → 21.2% | 12.1% → 13.6% | 0.161 → 0.148 | K | NOT CONFIRMED |
 | Josiah Ragsdale | 28 vs 28 | — | — | — | — | TEAM CHANGE |
 | Josiah Ragsdale | 42 vs 42 | — | — | — | — | TEAM CHANGE |
-| Johanfran Garcia | 14 vs 14 (57/64 PA) | 40.4% → 29.7% | 7.0% → 12.5% | 0.157 → 0.273 | K, BB, ISO | SUPPORTS CHANGE |
-| Johanfran Garcia | 28 vs 28 (121/121 PA) | 25.6% → 34.7% | 3.3% → 9.9% | 0.164 → 0.217 | BB | NOT CONFIRMED |
-| Johanfran Garcia | 42 vs 42 | — | — | — | — | INSUFFICIENT GAMES |
 | Handelfry Encarnacion | 14 vs 14 (65/68 PA) | 20.0% → 7.4% | 13.8% → 11.8% | 0.018 → 0.190 | K, ISO | SUPPORTS CHANGE |
 | Handelfry Encarnacion | 28 vs 28 (134/133 PA) | 14.9% → 13.5% | 17.2% → 12.8% | 0.196 → 0.106 | none | NOT CONFIRMED |
 | Handelfry Encarnacion | 42 vs 42 (207/202 PA) | 15.5% → 14.4% | 18.8% → 14.4% | 0.147 → 0.132 | none | NOT CONFIRMED |
@@ -244,12 +241,6 @@ Each line represents a **separate chronological block** of games. The final bloc
 | Josiah Ragsdale | 3 / 440 | 1-14 | 2026-08-21 | 66 | 0.214 | 0.303 | 0.393 | 0.179 | 31.8% | 12.1% | 2 |
 | Josiah Ragsdale | 3 / 440 | 15-28 | 2026-09-11 | 66 | 0.283 | 0.424 | 0.491 | 0.207 | 15.2% | 15.2% | 3 |
 | Josiah Ragsdale | 3 / 440 | 29-30 (partial) | 2026-09-13 | 9 | 0.125 | 0.222 | 0.125 | 0.000 | 55.6% | 11.1% | 0 |
-| Johanfran Garcia | 1 / 546 | 1-14 | 2026-05-14 | 61 | 0.196 | 0.262 | 0.482 | 0.286 | 27.9% | 6.6% | 5 |
-| Johanfran Garcia | 1 / 546 | 15-28 | 2026-06-03 | 62 | 0.328 | 0.371 | 0.552 | 0.224 | 29.0% | 4.8% | 4 |
-| Johanfran Garcia | 1 / 546 | 29-42 | 2026-06-25 | 64 | 0.400 | 0.438 | 0.583 | 0.183 | 26.6% | 4.7% | 2 |
-| Johanfran Garcia | 1 / 546 | 43-56 | 2026-07-30 | 56 | 0.222 | 0.250 | 0.315 | 0.093 | 28.6% | 1.8% | 1 |
-| Johanfran Garcia | 1 / 546 | 57-70 | 2026-08-27 | 59 | 0.250 | 0.322 | 0.385 | 0.135 | 30.5% | 8.5% | 2 |
-| Johanfran Garcia | 1 / 546 | 71-80 (partial) | 2026-09-12 | 46 | 0.300 | 0.391 | 0.675 | 0.375 | 37.0% | 13.0% | 4 |
 | Handelfry Encarnacion | 1 / 249 | 1-14 | 2026-04-19 | 63 | 0.157 | 0.318 | 0.294 | 0.137 | 28.6% | 15.9% | 1 |
 | Handelfry Encarnacion | 1 / 249 | 15-28 | 2026-05-06 | 64 | 0.259 | 0.375 | 0.574 | 0.315 | 23.4% | 15.6% | 4 |
 | Handelfry Encarnacion | 1 / 249 | 29-42 | 2026-05-24 | 69 | 0.185 | 0.362 | 0.296 | 0.111 | 17.4% | 18.8% | 1 |
@@ -333,9 +324,6 @@ Events below are **as-of observations** of a 14v14 comparison at the date shown�
 | Josiah Ragsdale | 2026-05-30 | 42 | DOWNTREND | +4.4% | +6.2% | -0.129 |
 | Josiah Ragsdale | 2026-06-28 | 60 | UPTREND | -8.9% | -3.0% | +0.291 |
 | Josiah Ragsdale | 2026-09-11 | 114 | UPTREND | -16.7% | +3.0% | +0.029 |
-| Johanfran Garcia | 2026-06-03 | 28 | DOWNTREND | +1.2% | -1.7% | -0.062 |
-| Johanfran Garcia | 2026-07-30 | 56 | DOWNTREND | +2.0% | -2.9% | -0.091 |
-| Johanfran Garcia | 2026-09-06 | 77 | UPTREND | -11.2% | +12.2% | +0.015 |
 | Handelfry Encarnacion | 2026-05-06 | 28 | UPTREND | -5.1% | -0.2% | +0.177 |
 | Handelfry Encarnacion | 2026-06-02 | 49 | DOWNTREND | +0.5% | -2.5% | -0.240 |
 | Handelfry Encarnacion | 2026-06-27 | 70 | UPTREND | -6.9% | -3.6% | +0.156 |
@@ -396,7 +384,6 @@ The public feed supplied some grossly inconsistent catalog estimates. They are r
 - **Luis Escudero:** A, age 20: 14v14 K% 20.8%→9.3%, BB% 17.0%→18.5%, ISO 0.140→0.262; Only the short horizon is testable; NOT yet confirmed. Up to 28 same-team games assessed. Last game 2026-09-06. Collector interest and card price NOT validated.
 - **Cam Cannarella:** AAA, age 23: 14v14 K% 28.1%→19.4%, BB% 14.1%→10.4%, ISO 0.096→0.167; Only the short horizon is testable; NOT yet confirmed. Up to 28 same-team games assessed. Last game 2026-09-19. Collector interest and card price NOT validated.
 - **Josiah Ragsdale:** AA, age 22: 14v14 K% 30.3%→21.2%, BB% 12.1%→13.6%, ISO 0.161→0.148; Only the short horizon is testable; NOT yet confirmed. Up to 28 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.
-- **Johanfran Garcia:** AA, age 21: 14v14 K% 40.4%→29.7%, BB% 7.0%→12.5%, ISO 0.157→0.273; Recent improvement is NOT confirmed by the 28-game comparison. Up to 56 same-team games assessed. Last game 2026-09-12. Collector interest and card price NOT validated.
 - **Handelfry Encarnacion:** A, age 19: 14v14 K% 20.0%→7.4%, BB% 13.8%→11.8%, ISO 0.018→0.190; Recent improvement is NOT confirmed by the 28-game comparison. Up to 84 same-team games assessed. Last game 2026-08-28. Collector interest and card price NOT validated.
 - **Jaison Chourio:** AA, age 21: 14v14 K% 26.1%→14.8%, BB% 15.9%→13.1%, ISO 0.018→0.096; Longer-window evidence conflicts with a shorter improvement. Up to 84 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.
 - **Andrew Fischer:** AA, age 22: 14v14 K% 37.5%→28.1%, BB% 5.4%→31.2%, ISO 0.440→0.419; Recent improvement is NOT confirmed by the 28-game comparison. Up to 56 same-team games assessed. Last game 2026-09-13. Collector interest and card price NOT validated.

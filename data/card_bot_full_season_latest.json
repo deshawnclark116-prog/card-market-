@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-06",
-  "games_recorded": 9022,
+  "as_of": "2026-12-08",
+  "games_recorded": 8978,
   "note": "Click each history_path for all per-game records, 14-game blocks, 7-game checkpoints, phase events, season totals and team stints. Development phases are descriptive, not future-breakout or investment odds.",
   "player_count": 88,
   "players": [
@@ -379,6 +379,23 @@
       "season_pa": 556
     },
     {
+      "age": 20,
+      "current_direction": "UPTREND",
+      "development_phase": "CURRENT_UPTREND",
+      "early_signal_now": true,
+      "first_game": "2026-05-28",
+      "first_observed_uptrend": "2026-09-02",
+      "games_available": 36,
+      "history_path": "data/card_bot_season_players/2026/828076.json",
+      "last_game": "2026-09-06",
+      "last_observed_downtrend": null,
+      "last_observed_uptrend": "2026-09-02",
+      "level": "A",
+      "name": "Dax Kilby",
+      "player_id": "828076",
+      "season_pa": 164
+    },
+    {
       "age": 22,
       "current_direction": "UPTREND",
       "development_phase": "REBOUNDING_AFTER_DOWNTREND",
@@ -751,23 +768,6 @@
       "name": "Jhonny Level",
       "player_id": "815929",
       "season_pa": 548
-    },
-    {
-      "age": 21,
-      "current_direction": "UPTREND",
-      "development_phase": "REBOUNDING_AFTER_DOWNTREND",
-      "early_signal_now": true,
-      "first_game": "2026-04-21",
-      "first_observed_uptrend": "2026-09-06",
-      "games_available": 80,
-      "history_path": "data/card_bot_season_players/2026/703190.json",
-      "last_game": "2026-09-12",
-      "last_observed_downtrend": "2026-07-30",
-      "last_observed_uptrend": "2026-09-06",
-      "level": "AA",
-      "name": "Johanfran Garcia",
-      "player_id": "703190",
-      "season_pa": 348
     },
     {
       "age": 20,

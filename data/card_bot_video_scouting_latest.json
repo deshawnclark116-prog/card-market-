@@ -1,7 +1,7 @@
 {
   "actual_card_buy_candidates_from_video": 0,
   "approved_host_configuration_present": false,
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-08",
   "athletes": [
     {
       "baseball_evidence": "SHORT_SPIKE_NOT_CONFIRMED",
@@ -67,6 +67,16 @@
       "baseball_evidence": "EARLY_14_ONLY",
       "existing_public_exposure": "TOP_100_OR_HOBBY_UNVERIFIED",
       "film_priority": "STATISTICAL_CHANGE_REVIEW_FOOTAGE",
+      "name": "Dax Kilby",
+      "player_id": "828076",
+      "pool": "MILB_2026",
+      "source": "data/card_bot_full_season_latest.json",
+      "video_status": "NO_APPROVED_FOOTAGE_ANALYZED"
+    },
+    {
+      "baseball_evidence": "EARLY_14_ONLY",
+      "existing_public_exposure": "TOP_100_OR_HOBBY_UNVERIFIED",
+      "film_priority": "STATISTICAL_CHANGE_REVIEW_FOOTAGE",
       "name": "Demetrio Crisantes",
       "player_id": "702679",
       "pool": "MILB_2026",
@@ -119,16 +129,6 @@
       "film_priority": "STATISTICAL_CHANGE_REVIEW_FOOTAGE",
       "name": "Jes\u00fas Made",
       "player_id": "815908",
-      "pool": "MILB_2026",
-      "source": "data/card_bot_full_season_latest.json",
-      "video_status": "NO_APPROVED_FOOTAGE_ANALYZED"
-    },
-    {
-      "baseball_evidence": "SHORT_SPIKE_NOT_CONFIRMED",
-      "existing_public_exposure": "TOP_100_OR_HOBBY_UNVERIFIED",
-      "film_priority": "STATISTICAL_CHANGE_REVIEW_FOOTAGE",
-      "name": "Johanfran Garcia",
-      "player_id": "703190",
       "pool": "MILB_2026",
       "source": "data/card_bot_full_season_latest.json",
       "video_status": "NO_APPROVED_FOOTAGE_ANALYZED"
