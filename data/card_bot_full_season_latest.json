@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-12",
-  "games_recorded": 8978,
+  "as_of": "2026-12-13",
+  "games_recorded": 9018,
   "note": "Click each history_path for all per-game records, 14-game blocks, 7-game checkpoints, phase events, season totals and team stints. Development phases are descriptive, not future-breakout or investment odds.",
   "player_count": 88,
   "players": [
@@ -294,23 +294,6 @@
       "season_pa": 579
     },
     {
-      "age": 20,
-      "current_direction": "INSUFFICIENT",
-      "development_phase": "EARLIER_UPTREND_CURRENT_WINDOW_UNAVAILABLE",
-      "early_signal_now": false,
-      "first_game": "2026-04-03",
-      "first_observed_uptrend": "2026-05-14",
-      "games_available": 101,
-      "history_path": "data/card_bot_season_players/2026/808024.json",
-      "last_game": "2026-09-13",
-      "last_observed_downtrend": "2026-09-06",
-      "last_observed_uptrend": "2026-08-27",
-      "level": "A+",
-      "name": "Carlos Virahonda",
-      "player_id": "808024",
-      "season_pa": 448
-    },
-    {
       "age": 23,
       "current_direction": "MIXED",
       "development_phase": "EARLIER_UPTREND_NOW_MIXED_OR_FLAT",
@@ -411,6 +394,23 @@
       "name": "Demetrio Crisantes",
       "player_id": "702679",
       "season_pa": 395
+    },
+    {
+      "age": 22,
+      "current_direction": "INSUFFICIENT",
+      "development_phase": "EARLIER_UPTREND_CURRENT_WINDOW_UNAVAILABLE",
+      "early_signal_now": false,
+      "first_game": "2026-04-02",
+      "first_observed_uptrend": "2026-05-05",
+      "games_available": 141,
+      "history_path": "data/card_bot_season_players/2026/805127.json",
+      "last_game": "2026-09-20",
+      "last_observed_downtrend": "2026-07-30",
+      "last_observed_uptrend": "2026-08-23",
+      "level": "AA",
+      "name": "Devin Taylor",
+      "player_id": "805127",
+      "season_pa": 647
     },
     {
       "age": 20,
