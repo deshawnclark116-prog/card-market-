@@ -1,6 +1,6 @@
 # Card Bot — Daily Scouting Board
 
-**Last scan:** 2026-12-16 | **Status:** EARLY_SKILL_WATCHLIST_OFFSEASON_NO_BUYS
+**Last scan:** 2026-12-17 | **Status:** EARLY_SKILL_WATCHLIST_OFFSEASON_NO_BUYS
 
 **Paper-only experiment:** unverified catalog dollar values are HIDDEN. A verified same-card sale median is NOT an active offer. A player skill-change score is NOT an investment score.
 
@@ -30,7 +30,7 @@
 - Skill-change candidates: **21**
 - Full-season tracking: **every available game** from first to last in a sampled player's season, including earlier streaks, slumps, rebounds and team changes
 - Players with complete development histories: **88**
-- Individual game observations retained: **9018**
+- Individual game observations retained: **9034**
 - Compare all-season 14-game blocks plus **rolling 7/14/28-game checkpoints**, saved every seven games and at the last game
 - Separate most recent comparison periods: **14v14, 28v28, 42v42** (up to 84 recent games); those overlapping horizons do not determine the entire seasonal history
 - [**Open the full-season index**](data/card_bot_full_season_latest.json) to find one readable JSON file per player (all games, rolling checkpoints, phase events)
@@ -94,8 +94,8 @@ These phase counts include **all sampled hitters**, not merely today's top break
 
 | Development phase (descriptive) | Players |
 |---|---:|
-| REGRESSING AFTER UPTREND | 21 |
-| EARLIER UPTREND CURRENT WINDOW UNAVAILABLE | 19 |
+| REGRESSING AFTER UPTREND | 22 |
+| EARLIER UPTREND CURRENT WINDOW UNAVAILABLE | 18 |
 | EARLIER UPTREND NOW MIXED OR FLAT | 18 |
 | REBOUNDING AFTER DOWNTREND | 18 |
 | INSUFFICIENT RECENT EVIDENCE | 6 |
@@ -111,6 +111,7 @@ These phase counts include **all sampled hitters**, not merely today's top break
 | Player | Level | Games tracked | Earlier uptrend first seen | Current phase | Last game |
 |---|---|---:|---|---|---|
 | [Leo Balcazar](data/card_bot_season_players/2026/699114.json) | AAA | 138 | 2026-07-31 | REGRESSING AFTER UPTREND | 2026-09-20 |
+| [Raudi Rodriguez](data/card_bot_season_players/2026/804558.json) | AAA | 133 | 2026-05-07 | REGRESSING AFTER UPTREND | 2026-09-20 |
 | [Caleb Bonemer](data/card_bot_season_players/2026/815352.json) | AA | 131 | 2026-05-06 | REGRESSING AFTER UPTREND | 2026-09-13 |
 | [Eric Hartman](data/card_bot_season_players/2026/807080.json) | AA | 128 | 2026-05-07 | REGRESSING AFTER UPTREND | 2026-09-13 |
 | [Carlos Sanchez](data/card_bot_season_players/2026/800176.json) | AA | 127 | 2026-05-08 | REGRESSING AFTER UPTREND | 2026-09-13 |
@@ -129,7 +130,6 @@ These phase counts include **all sampled hitters**, not merely today's top break
 | [Brailyn Antunez](data/card_bot_season_players/2026/829073.json) | A | 92 | 2026-06-20 | REGRESSING AFTER UPTREND | 2026-09-06 |
 | [Luis Arana](data/card_bot_season_players/2026/829854.json) | A | 81 | 2026-08-12 | REGRESSING AFTER UPTREND | 2026-09-05 |
 | [Gage Miller](data/card_bot_season_players/2026/824028.json) | AAA | 80 | 2026-05-22 | REGRESSING AFTER UPTREND | 2026-09-19 |
-| [Franklin Primera](data/card_bot_season_players/2026/829398.json) | A | 78 | 2026-09-01 | REGRESSING AFTER UPTREND | 2026-09-06 |
 More histories (38) are in the full-season JSON.
 
 

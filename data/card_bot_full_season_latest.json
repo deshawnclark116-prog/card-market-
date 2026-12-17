@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-16",
-  "games_recorded": 9018,
+  "as_of": "2026-12-17",
+  "games_recorded": 9034,
   "note": "Click each history_path for all per-game records, 14-game blocks, 7-game checkpoints, phase events, season totals and team stints. Development phases are descriptive, not future-breakout or investment odds.",
   "player_count": 88,
   "players": [
@@ -1229,6 +1229,23 @@
       "season_pa": 538
     },
     {
+      "age": 23,
+      "current_direction": "DOWNTREND",
+      "development_phase": "REGRESSING_AFTER_UPTREND",
+      "early_signal_now": false,
+      "first_game": "2026-04-03",
+      "first_observed_uptrend": "2026-05-07",
+      "games_available": 133,
+      "history_path": "data/card_bot_season_players/2026/804558.json",
+      "last_game": "2026-09-20",
+      "last_observed_downtrend": "2026-09-20",
+      "last_observed_uptrend": "2026-06-28",
+      "level": "AAA",
+      "name": "Raudi Rodriguez",
+      "player_id": "804558",
+      "season_pa": 588
+    },
+    {
       "age": 19,
       "current_direction": "DOWNTREND",
       "development_phase": "REGRESSING_AFTER_UPTREND",
@@ -1414,23 +1431,6 @@
       "name": "Welbyn Francisca",
       "player_id": "806988",
       "season_pa": 347
-    },
-    {
-      "age": 22,
-      "current_direction": "INSUFFICIENT",
-      "development_phase": "EARLIER_UPTREND_CURRENT_WINDOW_UNAVAILABLE",
-      "early_signal_now": false,
-      "first_game": "2026-04-07",
-      "first_observed_uptrend": "2026-06-26",
-      "games_available": 117,
-      "history_path": "data/card_bot_season_players/2026/800060.json",
-      "last_game": "2026-09-18",
-      "last_observed_downtrend": "2026-08-21",
-      "last_observed_uptrend": "2026-08-04",
-      "level": "AA",
-      "name": "Xavier Isaac",
-      "player_id": "800060",
-      "season_pa": 500
     },
     {
       "age": 20,
