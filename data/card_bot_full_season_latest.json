@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-20",
-  "games_recorded": 9034,
+  "as_of": "2026-12-21",
+  "games_recorded": 9030,
   "note": "Click each history_path for all per-game records, 14-game blocks, 7-game checkpoints, phase events, season totals and team stints. Development phases are descriptive, not future-breakout or investment odds.",
   "player_count": 88,
   "players": [
@@ -411,6 +411,23 @@
       "name": "Devin Taylor",
       "player_id": "805127",
       "season_pa": 647
+    },
+    {
+      "age": 21,
+      "current_direction": "INSUFFICIENT",
+      "development_phase": "EARLIER_UPTREND_CURRENT_WINDOW_UNAVAILABLE",
+      "early_signal_now": false,
+      "first_game": "2026-04-03",
+      "first_observed_uptrend": "2026-05-13",
+      "games_available": 112,
+      "history_path": "data/card_bot_season_players/2026/808234.json",
+      "last_game": "2026-09-13",
+      "last_observed_downtrend": "2026-08-29",
+      "last_observed_uptrend": "2026-08-11",
+      "level": "A+",
+      "name": "Eduardo Quintero",
+      "player_id": "808234",
+      "season_pa": 506
     },
     {
       "age": 20,
@@ -836,23 +853,6 @@
       "name": "Josiah Hartshorn",
       "player_id": "815824",
       "season_pa": 562
-    },
-    {
-      "age": 22,
-      "current_direction": "UPTREND",
-      "development_phase": "REBOUNDING_AFTER_DOWNTREND",
-      "early_signal_now": true,
-      "first_game": "2026-04-04",
-      "first_observed_uptrend": "2026-06-28",
-      "games_available": 116,
-      "history_path": "data/card_bot_season_players/2026/828824.json",
-      "last_game": "2026-09-13",
-      "last_observed_downtrend": "2026-05-30",
-      "last_observed_uptrend": "2026-09-11",
-      "level": "AA",
-      "name": "Josiah Ragsdale",
-      "player_id": "828824",
-      "season_pa": 524
     },
     {
       "age": 19,
