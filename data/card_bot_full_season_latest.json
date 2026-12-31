@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "games_recorded": 9030,
   "note": "Click each history_path for all per-game records, 14-game blocks, 7-game checkpoints, phase events, season totals and team stints. Development phases are descriptive, not future-breakout or investment odds.",
   "player_count": 88,
@@ -923,7 +923,7 @@
       "season_pa": 337
     },
     {
-      "age": 19,
+      "age": 20,
       "current_direction": "INSUFFICIENT",
       "development_phase": "EARLIER_UPTREND_CURRENT_WINDOW_UNAVAILABLE",
       "early_signal_now": false,
