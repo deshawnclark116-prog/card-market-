@@ -1,6 +1,6 @@
 # Card Bot — 2027 High School Draft Watch
 
-**Scan date:** 2026-12-31 | **Target class:** High-school graduation 2027
+**Scan date:** 2027-01-01 | **Target class:** High-school graduation 2027
 
 **Film scouting:** [Actual video evidence board](VIDEO_SCOUTING_BOARD.md) records only source-licensed decoded videos; being on this roster does NOT mean the video engine has watched this player.
 
@@ -9,7 +9,7 @@
 Our goal is to discover measurable player development **before the 2027 MLB Draft and first Bowman card release/repricing**. This is a **PRE-CARD RESEARCH** list, not a list of buyable Bowman 1st autos. Existing USA Baseball national-team selections are highly publicized and MUST NOT be described as undiscovered sleepers.
 
 - Verified 2027-graduate roster entries in sampled public sources: **68**
-- Event-level velocity observations matched to these entries: **10**
+- Event-level velocity observations matched to these entries: **4**
 - Unconfirmed increases in public event peak velocity: **0**
 - Confirmed future breakouts: **0** — no evidence supports such a claim.
 - Verified cheap 1st Bowman autos: **0** — not researched/available as an actionable card class.
@@ -25,7 +25,7 @@ Our goal is to discover measurable player development **before the 2027 MLB Draf
 | [Source](https://www.perfectgame.org/Events/velocities/default.aspx?event=141563) | NO — not verified | 0 | Public event-level measured max FB mph |
 | [Source](https://www.perfectgame.org/Events/Rosters.aspx?event=139793) | yes | 11 | Public graduation-year eligibility |
 | [Source](https://www.perfectgame.org/Events/velocities/default.aspx?event=139793) | yes | 1426 | Public event-level measured max FB mph |
-| [Source](https://www.perfectgame.org/Records/statrankings.aspx) | yes | 299 | Public cross-event top FB speeds; TOP-ONLY BIAS |
+| [Source](https://www.perfectgame.org/Records/statrankings.aspx) | yes | 0 | Public cross-event top FB speeds; TOP-ONLY BIAS |
 
 ## All class-2027 players in public roster samples
 
@@ -35,22 +35,20 @@ Do not confuse a high raw fastball peak, being selected to Team USA, or a card b
 
 | Player | Provisional video roster key | Grad | Position | 2026 USA 18U | Public max-FB event observations | Change | Status |
 |---|---|---:|---|---|---|---|---|
-| Brogan Witcher | hs2027_6723112c2a6eccd6 | 2027 | RHP/C | YES — already prominent | [2026-06-30: 96 mph](https://www.perfectgame.org/Records/statrankings.aspx) | — | SINGLE EVENT PEAK NO CHANGE DETECTABLE |
-| Chase Fuller | hs2027_8d0195f8ae1ca620 | 2027 | INF/RHP | YES — already prominent | [2026-06-30: 94 mph](https://www.perfectgame.org/Records/statrankings.aspx) | — | SINGLE EVENT PEAK NO CHANGE DETECTABLE |
-| Connor Salerno | hs2027_137bb547f1e929bd | 2027 | LHP | YES — already prominent | [2026-06-30: 96 mph](https://www.perfectgame.org/Records/statrankings.aspx) | — | SINGLE EVENT PEAK NO CHANGE DETECTABLE |
-| Ethan Gustus | hs2027_bd28482ce9aa1f4e | 2027 | RHP | YES — already prominent | [2026-06-30: 93 mph](https://www.perfectgame.org/Records/statrankings.aspx) | — | SINGLE EVENT PEAK NO CHANGE DETECTABLE |
-| George Ferguson | hs2027_d76c4324ffbe322c | 2027 | RHP | YES — already prominent | [2026-06-30: 98 mph](https://www.perfectgame.org/Records/statrankings.aspx) | — | SINGLE EVENT PEAK NO CHANGE DETECTABLE |
 | Jake Ivey | hs2027_13feb7421e02f075 | 2027 | LHP | YES — already prominent | [2026-10-12: 94 mph](https://www.perfectgame.org/Events/velocities/default.aspx?event=139793) | — | SINGLE EVENT PEAK NO CHANGE DETECTABLE |
 | Johnny Evans | hs2027_20065ea84afddfce | 2027 | RHP | no verification from source | [2026-10-12: 90 mph](https://www.perfectgame.org/Events/velocities/default.aspx?event=139793) | — | SINGLE EVENT PEAK NO CHANGE DETECTABLE |
 | Justin Fanning | hs2027_f2ee6e8a0b945032 | 2027 | RHP | no verification from source | [2026-10-12: 87 mph](https://www.perfectgame.org/Events/velocities/default.aspx?event=139793) | — | SINGLE EVENT PEAK NO CHANGE DETECTABLE |
-| Samir Mohammed | hs2027_dbe6c432f97f6548 | 2027 | RHP | YES — already prominent | [2026-06-30: 98 mph](https://www.perfectgame.org/Records/statrankings.aspx); [2026-10-12: 100 mph](https://www.perfectgame.org/Events/velocities/default.aspx?event=139793) | +2 mph | NO LARGE CHANGE IN EVENT PEAK VELOCITY |
+| Samir Mohammed | hs2027_dbe6c432f97f6548 | 2027 | RHP | YES — already prominent | [2026-10-12: 100 mph](https://www.perfectgame.org/Events/velocities/default.aspx?event=139793) | — | SINGLE EVENT PEAK NO CHANGE DETECTABLE |
 | Adryan Diaz | hs2027_0af27dbddc0e4ec0 | 2027 | 1B | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Andrew Carlson | hs2027_f7ae1045081aab5b | 2027 | RHP | YES — already prominent | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Ashton Boyajian | hs2027_f59e809547c956ff | 2027 | 1B | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Beau Tait | hs2027_511d613e38a57b18 | 2027 | 1B | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Brayden Longo | hs2027_858da9900a9c90b5 | 2027 | OF | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Broder Katke | hs2027_941718f278737043 | 2027 | C | YES — already prominent | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
+| Brogan Witcher | hs2027_6723112c2a6eccd6 | 2027 | RHP/C | YES — already prominent | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
+| Chase Fuller | hs2027_8d0195f8ae1ca620 | 2027 | INF/RHP | YES — already prominent | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Connor Geraci | hs2027_3d435a6e81f2bfcb | 2027 | 1B | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
+| Connor Salerno | hs2027_137bb547f1e929bd | 2027 | LHP | YES — already prominent | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Connor Smith | hs2027_e73f4af5e68f2c21 | 2027 | MIF | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Cooper Collins | hs2027_699180b0b6292c1c | 2027 | C | YES — already prominent | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Daniel Alvarez | hs2027_7ccc36232dbb8dd0 | 2027 | RHP | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
@@ -60,7 +58,9 @@ Do not confuse a high raw fastball peak, being selected to Team USA, or a card b
 | Dylan Seward | hs2027_e4b31b88ea8d9e01 | 2027 | INF | YES — already prominent | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Ethan Broome | hs2027_4a7c8c61e1601c8f | 2027 | 1B | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Ethan Dubois | hs2027_d38b1f37c16174ba | 2027 | SS | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
+| Ethan Gustus | hs2027_bd28482ce9aa1f4e | 2027 | RHP | YES — already prominent | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Gavin Jenkins | hs2027_ca672d0ded5f579e | 2027 | OF | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
+| George Ferguson | hs2027_d76c4324ffbe322c | 2027 | RHP | YES — already prominent | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Gian Diaz | hs2027_212f9dea9553e999 | 2027 | OF | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Graham Houston | hs2027_446120ca675c0842 | 2027 | UT | YES — already prominent | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |
 | Hayden Hatcher | hs2027_7dc1e56179a7338f | 2027 | MIF | no verification from source | unavailable | — | NO PUBLIC MEASUREMENT AVAILABLE |

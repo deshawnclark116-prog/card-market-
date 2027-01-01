@@ -1,155 +1,10 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "confirmed_breakout_players": 0,
   "coverage_warning": "Partial PUBLIC tournament-roster and event-max-velocity snapshots, not a comprehensive national high-school database. No free DiamondKast access, hitting game logs, pitching command, spin, or replicated pitch-quality evidence. Showcase and public top-velocity leaderboard selection bias against unknown players. A 3+ mph jump between event PEAKS may be noise, environment, measurement changes or small sample; it does NOT establish a future skill breakout. Event name joins are not verified persistent identities; no Bowman card market claims or purchase recommendations.",
   "draft_class": 2027,
   "observed_velocity_increases": 0,
   "players": [
-    {
-      "bowman_first_auto_status": "NOT_VERIFIED_OR_NOT_YET_ISSUED",
-      "card_buy_eligible": false,
-      "draft_outcome": "NOT_EVALUATED_NO_SIGNING_PROJECTION",
-      "evidence_not_prediction": true,
-      "fastball_peak_change_mph": null,
-      "graduation_year": 2027,
-      "market_exposure": "NATIONAL_TEAM_PUBLICLY_RECOGNIZED",
-      "measurement_status": "SINGLE_EVENT_PEAK_NO_CHANGE_DETECTABLE",
-      "name": "Brogan Witcher",
-      "national_team_2026": true,
-      "observations": [
-        {
-          "event": "2026 PG 17U WWBA National Championship",
-          "event_end": "2026-06-30",
-          "event_id": "pg_2026_17u_wwba",
-          "fastball_peak_mph": 96,
-          "name": "Brogan Witcher",
-          "source": "https://www.perfectgame.org/Records/statrankings.aspx",
-          "type": "TOP_PUBLIC_EVENT_FB_PEAK_LEADERBOARD_NOT_FULL_SAMPLE"
-        }
-      ],
-      "player_id": "hs2027_6723112c2a6eccd6",
-      "player_id_origin": "PROVISIONAL_NAME_CLASS_KEY_NOT_PROVIDER_ID",
-      "position": "RHP/C",
-      "source_roster_urls": [
-        "https://www.usabaseball.com/team/18u/roster"
-      ]
-    },
-    {
-      "bowman_first_auto_status": "NOT_VERIFIED_OR_NOT_YET_ISSUED",
-      "card_buy_eligible": false,
-      "draft_outcome": "NOT_EVALUATED_NO_SIGNING_PROJECTION",
-      "evidence_not_prediction": true,
-      "fastball_peak_change_mph": null,
-      "graduation_year": 2027,
-      "market_exposure": "NATIONAL_TEAM_PUBLICLY_RECOGNIZED",
-      "measurement_status": "SINGLE_EVENT_PEAK_NO_CHANGE_DETECTABLE",
-      "name": "Chase Fuller",
-      "national_team_2026": true,
-      "observations": [
-        {
-          "event": "2026 PG 17U WWBA National Championship",
-          "event_end": "2026-06-30",
-          "event_id": "pg_2026_17u_wwba",
-          "fastball_peak_mph": 94,
-          "name": "Chase Fuller",
-          "source": "https://www.perfectgame.org/Records/statrankings.aspx",
-          "type": "TOP_PUBLIC_EVENT_FB_PEAK_LEADERBOARD_NOT_FULL_SAMPLE"
-        }
-      ],
-      "player_id": "hs2027_8d0195f8ae1ca620",
-      "player_id_origin": "PROVISIONAL_NAME_CLASS_KEY_NOT_PROVIDER_ID",
-      "position": "INF/RHP",
-      "source_roster_urls": [
-        "https://www.usabaseball.com/team/18u/roster"
-      ]
-    },
-    {
-      "bowman_first_auto_status": "NOT_VERIFIED_OR_NOT_YET_ISSUED",
-      "card_buy_eligible": false,
-      "draft_outcome": "NOT_EVALUATED_NO_SIGNING_PROJECTION",
-      "evidence_not_prediction": true,
-      "fastball_peak_change_mph": null,
-      "graduation_year": 2027,
-      "market_exposure": "NATIONAL_TEAM_PUBLICLY_RECOGNIZED",
-      "measurement_status": "SINGLE_EVENT_PEAK_NO_CHANGE_DETECTABLE",
-      "name": "Connor Salerno",
-      "national_team_2026": true,
-      "observations": [
-        {
-          "event": "2026 PG 17U WWBA National Championship",
-          "event_end": "2026-06-30",
-          "event_id": "pg_2026_17u_wwba",
-          "fastball_peak_mph": 96,
-          "name": "Connor Salerno",
-          "source": "https://www.perfectgame.org/Records/statrankings.aspx",
-          "type": "TOP_PUBLIC_EVENT_FB_PEAK_LEADERBOARD_NOT_FULL_SAMPLE"
-        }
-      ],
-      "player_id": "hs2027_137bb547f1e929bd",
-      "player_id_origin": "PROVISIONAL_NAME_CLASS_KEY_NOT_PROVIDER_ID",
-      "position": "LHP",
-      "source_roster_urls": [
-        "https://www.usabaseball.com/team/18u/roster"
-      ]
-    },
-    {
-      "bowman_first_auto_status": "NOT_VERIFIED_OR_NOT_YET_ISSUED",
-      "card_buy_eligible": false,
-      "draft_outcome": "NOT_EVALUATED_NO_SIGNING_PROJECTION",
-      "evidence_not_prediction": true,
-      "fastball_peak_change_mph": null,
-      "graduation_year": 2027,
-      "market_exposure": "NATIONAL_TEAM_PUBLICLY_RECOGNIZED",
-      "measurement_status": "SINGLE_EVENT_PEAK_NO_CHANGE_DETECTABLE",
-      "name": "Ethan Gustus",
-      "national_team_2026": true,
-      "observations": [
-        {
-          "event": "2026 PG 17U WWBA National Championship",
-          "event_end": "2026-06-30",
-          "event_id": "pg_2026_17u_wwba",
-          "fastball_peak_mph": 93,
-          "name": "Ethan Gustus",
-          "source": "https://www.perfectgame.org/Records/statrankings.aspx",
-          "type": "TOP_PUBLIC_EVENT_FB_PEAK_LEADERBOARD_NOT_FULL_SAMPLE"
-        }
-      ],
-      "player_id": "hs2027_bd28482ce9aa1f4e",
-      "player_id_origin": "PROVISIONAL_NAME_CLASS_KEY_NOT_PROVIDER_ID",
-      "position": "RHP",
-      "source_roster_urls": [
-        "https://www.usabaseball.com/team/18u/roster"
-      ]
-    },
-    {
-      "bowman_first_auto_status": "NOT_VERIFIED_OR_NOT_YET_ISSUED",
-      "card_buy_eligible": false,
-      "draft_outcome": "NOT_EVALUATED_NO_SIGNING_PROJECTION",
-      "evidence_not_prediction": true,
-      "fastball_peak_change_mph": null,
-      "graduation_year": 2027,
-      "market_exposure": "NATIONAL_TEAM_PUBLICLY_RECOGNIZED",
-      "measurement_status": "SINGLE_EVENT_PEAK_NO_CHANGE_DETECTABLE",
-      "name": "George Ferguson",
-      "national_team_2026": true,
-      "observations": [
-        {
-          "event": "2026 PG 17U WWBA National Championship",
-          "event_end": "2026-06-30",
-          "event_id": "pg_2026_17u_wwba",
-          "fastball_peak_mph": 98,
-          "name": "George Ferguson",
-          "source": "https://www.perfectgame.org/Records/statrankings.aspx",
-          "type": "TOP_PUBLIC_EVENT_FB_PEAK_LEADERBOARD_NOT_FULL_SAMPLE"
-        }
-      ],
-      "player_id": "hs2027_d76c4324ffbe322c",
-      "player_id_origin": "PROVISIONAL_NAME_CLASS_KEY_NOT_PROVIDER_ID",
-      "position": "RHP",
-      "source_roster_urls": [
-        "https://www.usabaseball.com/team/18u/roster"
-      ]
-    },
     {
       "bowman_first_auto_status": "NOT_VERIFIED_OR_NOT_YET_ISSUED",
       "card_buy_eligible": false,
@@ -242,22 +97,13 @@
       "card_buy_eligible": false,
       "draft_outcome": "NOT_EVALUATED_NO_SIGNING_PROJECTION",
       "evidence_not_prediction": true,
-      "fastball_peak_change_mph": 2,
+      "fastball_peak_change_mph": null,
       "graduation_year": 2027,
       "market_exposure": "NATIONAL_TEAM_PUBLICLY_RECOGNIZED",
-      "measurement_status": "NO_LARGE_CHANGE_IN_EVENT_PEAK_VELOCITY",
+      "measurement_status": "SINGLE_EVENT_PEAK_NO_CHANGE_DETECTABLE",
       "name": "Samir Mohammed",
       "national_team_2026": true,
       "observations": [
-        {
-          "event": "2026 PG 17U WWBA National Championship",
-          "event_end": "2026-06-30",
-          "event_id": "pg_2026_17u_wwba",
-          "fastball_peak_mph": 98,
-          "name": "Samir Mohammed",
-          "source": "https://www.perfectgame.org/Records/statrankings.aspx",
-          "type": "TOP_PUBLIC_EVENT_FB_PEAK_LEADERBOARD_NOT_FULL_SAMPLE"
-        },
         {
           "event": "2026 PG WWBA World Championship",
           "event_end": "2026-10-12",
@@ -396,6 +242,44 @@
       "evidence_not_prediction": true,
       "fastball_peak_change_mph": null,
       "graduation_year": 2027,
+      "market_exposure": "NATIONAL_TEAM_PUBLICLY_RECOGNIZED",
+      "measurement_status": "NO_PUBLIC_MEASUREMENT_AVAILABLE",
+      "name": "Brogan Witcher",
+      "national_team_2026": true,
+      "observations": [],
+      "player_id": "hs2027_6723112c2a6eccd6",
+      "player_id_origin": "PROVISIONAL_NAME_CLASS_KEY_NOT_PROVIDER_ID",
+      "position": "RHP/C",
+      "source_roster_urls": [
+        "https://www.usabaseball.com/team/18u/roster"
+      ]
+    },
+    {
+      "bowman_first_auto_status": "NOT_VERIFIED_OR_NOT_YET_ISSUED",
+      "card_buy_eligible": false,
+      "draft_outcome": "NOT_EVALUATED_NO_SIGNING_PROJECTION",
+      "evidence_not_prediction": true,
+      "fastball_peak_change_mph": null,
+      "graduation_year": 2027,
+      "market_exposure": "NATIONAL_TEAM_PUBLICLY_RECOGNIZED",
+      "measurement_status": "NO_PUBLIC_MEASUREMENT_AVAILABLE",
+      "name": "Chase Fuller",
+      "national_team_2026": true,
+      "observations": [],
+      "player_id": "hs2027_8d0195f8ae1ca620",
+      "player_id_origin": "PROVISIONAL_NAME_CLASS_KEY_NOT_PROVIDER_ID",
+      "position": "INF/RHP",
+      "source_roster_urls": [
+        "https://www.usabaseball.com/team/18u/roster"
+      ]
+    },
+    {
+      "bowman_first_auto_status": "NOT_VERIFIED_OR_NOT_YET_ISSUED",
+      "card_buy_eligible": false,
+      "draft_outcome": "NOT_EVALUATED_NO_SIGNING_PROJECTION",
+      "evidence_not_prediction": true,
+      "fastball_peak_change_mph": null,
+      "graduation_year": 2027,
       "market_exposure": "COLLECTOR_HYPE_UNKNOWN",
       "measurement_status": "NO_PUBLIC_MEASUREMENT_AVAILABLE",
       "name": "Connor Geraci",
@@ -406,6 +290,25 @@
       "position": "1B",
       "source_roster_urls": [
         "https://www.perfectgame.org/Events/Rosters.aspx?event=141563"
+      ]
+    },
+    {
+      "bowman_first_auto_status": "NOT_VERIFIED_OR_NOT_YET_ISSUED",
+      "card_buy_eligible": false,
+      "draft_outcome": "NOT_EVALUATED_NO_SIGNING_PROJECTION",
+      "evidence_not_prediction": true,
+      "fastball_peak_change_mph": null,
+      "graduation_year": 2027,
+      "market_exposure": "NATIONAL_TEAM_PUBLICLY_RECOGNIZED",
+      "measurement_status": "NO_PUBLIC_MEASUREMENT_AVAILABLE",
+      "name": "Connor Salerno",
+      "national_team_2026": true,
+      "observations": [],
+      "player_id": "hs2027_137bb547f1e929bd",
+      "player_id_origin": "PROVISIONAL_NAME_CLASS_KEY_NOT_PROVIDER_ID",
+      "position": "LHP",
+      "source_roster_urls": [
+        "https://www.usabaseball.com/team/18u/roster"
       ]
     },
     {
@@ -586,6 +489,25 @@
       "evidence_not_prediction": true,
       "fastball_peak_change_mph": null,
       "graduation_year": 2027,
+      "market_exposure": "NATIONAL_TEAM_PUBLICLY_RECOGNIZED",
+      "measurement_status": "NO_PUBLIC_MEASUREMENT_AVAILABLE",
+      "name": "Ethan Gustus",
+      "national_team_2026": true,
+      "observations": [],
+      "player_id": "hs2027_bd28482ce9aa1f4e",
+      "player_id_origin": "PROVISIONAL_NAME_CLASS_KEY_NOT_PROVIDER_ID",
+      "position": "RHP",
+      "source_roster_urls": [
+        "https://www.usabaseball.com/team/18u/roster"
+      ]
+    },
+    {
+      "bowman_first_auto_status": "NOT_VERIFIED_OR_NOT_YET_ISSUED",
+      "card_buy_eligible": false,
+      "draft_outcome": "NOT_EVALUATED_NO_SIGNING_PROJECTION",
+      "evidence_not_prediction": true,
+      "fastball_peak_change_mph": null,
+      "graduation_year": 2027,
       "market_exposure": "COLLECTOR_HYPE_UNKNOWN",
       "measurement_status": "NO_PUBLIC_MEASUREMENT_AVAILABLE",
       "name": "Gavin Jenkins",
@@ -596,6 +518,25 @@
       "position": "OF",
       "source_roster_urls": [
         "https://www.perfectgame.org/Events/Rosters.aspx?event=141563"
+      ]
+    },
+    {
+      "bowman_first_auto_status": "NOT_VERIFIED_OR_NOT_YET_ISSUED",
+      "card_buy_eligible": false,
+      "draft_outcome": "NOT_EVALUATED_NO_SIGNING_PROJECTION",
+      "evidence_not_prediction": true,
+      "fastball_peak_change_mph": null,
+      "graduation_year": 2027,
+      "market_exposure": "NATIONAL_TEAM_PUBLICLY_RECOGNIZED",
+      "measurement_status": "NO_PUBLIC_MEASUREMENT_AVAILABLE",
+      "name": "George Ferguson",
+      "national_team_2026": true,
+      "observations": [],
+      "player_id": "hs2027_d76c4324ffbe322c",
+      "player_id_origin": "PROVISIONAL_NAME_CLASS_KEY_NOT_PROVIDER_ID",
+      "position": "RHP",
+      "source_roster_urls": [
+        "https://www.usabaseball.com/team/18u/roster"
       ]
     },
     {
@@ -1398,7 +1339,7 @@
     }
   ],
   "players_with_verified_2027_graduation": 68,
-  "public_event_velocity_measurements": 10,
+  "public_event_velocity_measurements": 4,
   "schema": "HS_PRE_DRAFT_RAW_EVENT_RADAR_V1",
   "source_diagnostics": [
     {
@@ -1434,7 +1375,7 @@
     {
       "available": true,
       "purpose": "Public cross-event top FB speeds; TOP-ONLY BIAS",
-      "raw_velocities_extracted": 299,
+      "raw_velocities_extracted": 0,
       "url": "https://www.perfectgame.org/Records/statrankings.aspx"
     }
   ],
